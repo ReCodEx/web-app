@@ -178,7 +178,7 @@ const EditUserProfileForm = ({
         <p className="text-body-secondary">
           <FormattedMessage
             id="app.editUserProfile.passwordInstructions"
-            defaultMessage="If you do not want to change your password leave these inputs blank."
+            defaultMessage="If you do not want to change your password, leave these inputs blank."
           />
         </p>
 
@@ -193,7 +193,7 @@ const EditUserProfileForm = ({
             <p>
               <FormattedMessage
                 id="app.editUserProfile.emptyLocalPasswordExplain"
-                defaultMessage="You may not sign in to ReCodEx using local account until you set the password."
+                defaultMessage="You may not sign in to ReCodEx using the local account until you set the password."
               />
             </p>
           </Callout>

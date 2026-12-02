@@ -5,13 +5,13 @@ const BOX_TYPE_DESCRIPTIONS = {
   bison: (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.bison"
-      defaultMessage="Specialized box that executes bison parser generator."
+      defaultMessage="Specialized box that executes the bison parser generator."
     />
   ),
   'custom-compilation': (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.custom-compilation"
-      defaultMessage="Generic compilation box that invokes any executable and treats it as a compiler. It may also be used for similar tools (e.g., macro preprocessor or liker)."
+      defaultMessage="Generic compilation box that invokes any executable and treats it as a compiler. It may also be used for similar tools (e.g., macro preprocessor or linker)."
     />
   ),
   'elf-exec': (
@@ -35,7 +35,7 @@ const BOX_TYPE_DESCRIPTIONS = {
   'file-name': (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.file-name"
-      defaultMessage="Converts a file into a string which holds internal path to the file. Particularly useful when files needs to be listed in command line arguments."
+      defaultMessage="Converts a file into a string which holds the internal path to the file. Particularly useful when files need to be listed in command line arguments."
     />
   ),
   'file-to-array': (
@@ -47,31 +47,31 @@ const BOX_TYPE_DESCRIPTIONS = {
   'files-names': (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.files-names"
-      defaultMessage="Converts a list of files into a list of strings where each string holds internal path to the corresponding file. Particularly useful when files needs to be listed in command line arguments."
+      defaultMessage="Converts a list of files into a list of strings where each string holds the internal path to the corresponding file. Particularly useful when files need to be listed in command line arguments."
     />
   ),
   fpc: (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.fpc"
-      defaultMessage="Specialized box that invokes FreePascal compiler."
+      defaultMessage="Specialized box that invokes the FreePascal compiler."
     />
   ),
   'g++': (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.gpp"
-      defaultMessage="Specialized box that invokes g++ compiler."
+      defaultMessage="Specialized box that invokes the g++ compiler."
     />
   ),
   gcc: (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.gcc"
-      defaultMessage="Specialized box that invokes gcc compiler."
+      defaultMessage="Specialized box that invokes the gcc compiler."
     />
   ),
   'haskell-compilation': (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.haskell-compilation"
-      defaultMessage="Specialized box that invokes Haskell compiler."
+      defaultMessage="Specialized box that invokes the Haskell compiler."
     />
   ),
   'haskell-exec': (
@@ -119,37 +119,37 @@ const BOX_TYPE_DESCRIPTIONS = {
   mcs: (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.mcs"
-      defaultMessage="Specialized box that invokes mcs (Mono C#) compiler. (DEPRECATED)"
+      defaultMessage="Specialized box that invokes the mcs (Mono C#) compiler. (DEPRECATED)"
     />
   ),
   'mono-exec': (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.mono-exec"
-      defaultMessage="Specialized box that executes C# solution compiled for Mono runtime. (DEPRECATED)"
+      defaultMessage="Specialized box that executes C# solutions compiled for the Mono runtime. (DEPRECATED)"
     />
   ),
   node: (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.node"
-      defaultMessage="Specialized box that executes JavaScript solutions in Nodejs runtime."
+      defaultMessage="Specialized box that executes JavaScript solutions in the Node.js runtime."
     />
   ),
   'file-out': (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.file-out"
-      defaultMessage="Output box that represents a file which is being exported from the pipeline (e.g., to pass newly created executable from compilation pipeline into the next one)."
+      defaultMessage="Output box that represents a file which is being exported from the pipeline (e.g., to pass a newly created executable from the compilation pipeline into the next one)."
     />
   ),
   'files-out': (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.files-out"
-      defaultMessage="Output box that represents a list of file which are being exported from the pipeline (e.g., to pass newly created executables from compilation pipeline into the next one)."
+      defaultMessage="Output box that represents a list of files which are being exported from the pipeline (e.g., to pass newly created executables from the compilation pipeline into the next one)."
     />
   ),
   php: (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.php"
-      defaultMessage="Specialized box that executes PHP solutions using PHP-CLI runtime."
+      defaultMessage="Specialized box that executes PHP solutions using the PHP-CLI runtime."
     />
   ),
   python3: (
@@ -161,7 +161,7 @@ const BOX_TYPE_DESCRIPTIONS = {
   judge: (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.judge"
-      defaultMessage="Box that invokes judge that determines correctness of the result yielded by tested solution."
+      defaultMessage="Box that invokes a judge that determines the correctness of the result yielded by the tested solution."
     />
   ),
   'script-exec': (
@@ -179,7 +179,7 @@ const BOX_TYPE_DESCRIPTIONS = {
   'prolog-compilation': (
     <FormattedMessage
       id="app.pipelines.boxTypeDescription.prolog-compilation"
-      defaultMessage="Specialized box that invokes SWI prolog compiler."
+      defaultMessage="Specialized box that invokes the SWI-Prolog compiler."
     />
   ),
   'wrapped-exec': (

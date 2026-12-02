@@ -57,7 +57,7 @@ class EditFunctionNodeForm extends Component {
           <Callout variant="warning">
             <FormattedMessage
               id="app.scoreConfigExpression.editFunctionDialog.editDescription"
-              defaultMessage="Please note that modifying the type of existing function node may have some effect on the nested nodes. However, nested nodes will be preserved as much as possible."
+              defaultMessage="Please note that modifying the type of an existing function node may have some effect on the nested nodes. However, nested nodes will be preserved as much as possible."
             />
           </Callout>
         ) : (

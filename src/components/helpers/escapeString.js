@@ -5,7 +5,7 @@ const escapeString = string =>
     // http://www.ecma-international.org/ecma-262/5.1/#sec-7.8.4
     switch (character) {
       case '"':
-      case "'": // eslint-disable-line quotes
+      case "'":
       case '\\':
         return '\\' + character;
       // Four possible LineTerminator characters need to be escaped:

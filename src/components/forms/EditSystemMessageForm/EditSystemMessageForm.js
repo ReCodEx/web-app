@@ -77,7 +77,7 @@ const EditSystemMessageForm = ({
           label={
             <FormattedMessage
               id="app.editSystemMessageForm.role"
-              defaultMessage="Users with this role and its children can see notification."
+              defaultMessage="Users with this role and its children can see the notification."
             />
           }
         />
@@ -88,7 +88,7 @@ const EditSystemMessageForm = ({
           label={
             <FormattedMessage
               id="app.editSystemMessageForm.visibleFrom"
-              defaultMessage="Date from which is notification visible."
+              defaultMessage="Date from which the notification is visible."
             />
           }
         />
@@ -99,7 +99,7 @@ const EditSystemMessageForm = ({
           label={
             <FormattedMessage
               id="app.editSystemMessageForm.visibleTo"
-              defaultMessage="Date to which is notification visible."
+              defaultMessage="Date until which the notification is visible."
             />
           }
         />
@@ -156,7 +156,7 @@ const validate = ({ localizedTexts, type, role, visibleFrom, visibleTo }) => {
       textErrors.text = (
         <FormattedMessage
           id="app.editSystemMessageForm.validation.localizedText.text"
-          defaultMessage="Please fill the description."
+          defaultMessage="Please fill in the description."
         />
       );
     }
@@ -186,7 +186,7 @@ const validate = ({ localizedTexts, type, role, visibleFrom, visibleTo }) => {
     errors.visibleFrom = (
       <FormattedMessage
         id="app.editSystemMessageForm.validation.visibleFromBeforeTo"
-        defaultMessage="The visible from date cannot be after visible to date."
+        defaultMessage="The visible from date cannot be after the visible to date."
       />
     );
   }

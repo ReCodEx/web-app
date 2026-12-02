@@ -38,13 +38,13 @@ class NumericTextField extends Component {
       return validateMin !== null && validateMax !== null ? (
         <FormattedMessage
           id="app.numericTextField.validationFailedMinMax"
-          defaultMessage="The value must be in between {validateMin} and {validateMax}."
+          defaultMessage="The value must be between {validateMin} and {validateMax}."
           values={{ validateMin, validateMax }}
         />
       ) : validateMin !== null ? (
         <FormattedMessage
           id="app.numericTextField.validationFailedMin"
-          defaultMessage="The value must not be lesser than {validateMin}."
+          defaultMessage="The value must not be less than {validateMin}."
           values={{ validateMin }}
         />
       ) : (

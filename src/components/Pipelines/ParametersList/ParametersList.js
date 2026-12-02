@@ -34,13 +34,13 @@ const pipelineParams = {
   hasExtraFiles: (
     <FormattedMessage
       id="app.pipelineParams.hasExtraFiles"
-      defaultMessage="Extra source files can be added to tested solution"
+      defaultMessage="Extra source files can be added to the tested solution"
     />
   ),
   hasSuccessExitCodes: (
     <FormattedMessage
       id="app.pipelineParams.hasSuccessExitCodes"
-      defaultMessage="Configurable exit-codes that are accepted as a success when tested solution is executed"
+      defaultMessage="Configurable exit-codes that are accepted as a success when the tested solution is executed"
     />
   ),
 };

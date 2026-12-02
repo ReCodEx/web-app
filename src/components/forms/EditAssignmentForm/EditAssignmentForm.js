@@ -192,7 +192,7 @@ const DEADLINE_OPTIONS = [
         <Explanation id="deadlinesSingle">
           <FormattedMessage
             id="app.editAssignmentForm.deadlines.single.explanation"
-            defaultMessage="The assignment has only one deadline. Solutions submitted before the deadline are awarded up to given max. points, solutions submitted after the deadline are granted no points."
+            defaultMessage="The assignment has only one deadline. Solutions submitted before the deadline are awarded up to the given max. points, solutions submitted after the deadline are granted no points."
           />
         </Explanation>
       </>
@@ -462,7 +462,7 @@ class EditAssignmentForm extends Component {
                           <Explanation id="firstDeadlineExplanation">
                             <FormattedMessage
                               id="app.editAssignmentForm.firstDeadlineExplanation"
-                              defaultMessage="Students are expected to submit the solution before this deadline to receive full points. Solutions submitted after the first deadline receive lower amount of points."
+                              defaultMessage="Students are expected to submit the solution before this deadline to receive full points. Solutions submitted after the first deadline receive a lower amount of points."
                             />
                           </Explanation>
                         </>
@@ -490,7 +490,7 @@ class EditAssignmentForm extends Component {
                         <Explanation id="maxPointsExplanation">
                           <FormattedMessage
                             id="app.editAssignmentForm.maxPointsExplanation"
-                            defaultMessage="Maximal amount of points received for 100% correct solution submitted before the deadline."
+                            defaultMessage="Maximal amount of points received for a 100% correct solution submitted before the deadline."
                           />
                         </Explanation>
                       </>
@@ -544,7 +544,7 @@ class EditAssignmentForm extends Component {
                               <Explanation id="maxPointsSecondDeadlineExplanation">
                                 <FormattedMessage
                                   id="app.editAssignmentForm.maxPointsSecondDeadlineExplanation"
-                                  defaultMessage="Maximal amount of points received for 100% correct solution submitted after the first, but before the second deadline."
+                                  defaultMessage="Maximal amount of points received for a 100% correct solution submitted after the first, but before the second deadline."
                                 />
                               </Explanation>
                             </>
@@ -612,7 +612,7 @@ class EditAssignmentForm extends Component {
                     <Explanation id="pointsPercentualThresholdExplanation">
                       <FormattedMessage
                         id="app.editAssignmentForm.pointsPercentThresholdExplanation"
-                        defaultMessage="Minimal solution correctness (expressed in percents) that is required for regular scoring. Solutions below this threshold always gets zero points."
+                        defaultMessage="Minimal solution correctness (expressed in percent) that is required for regular scoring. Solutions below this threshold always get zero points."
                       />
                     </Explanation>
                   </>
@@ -689,7 +689,7 @@ class EditAssignmentForm extends Component {
                     <Explanation id="canViewLimitRatiosExplanation">
                       <FormattedMessage
                         id="app.editAssignmentForm.canViewLimitRatiosExplanation"
-                        defaultMessage="Whether the students can see the measured execution time and consumed memory of their solutions. The measurements are displayed relatively to the established limits, so the students do not see the absolute values but only a percentage."
+                        defaultMessage="Whether the students can see the measured execution time and consumed memory of their solutions. The measurements are displayed relative to the established limits, so the students do not see the absolute values but only a percentage."
                       />
                     </Explanation>
                   </span>
@@ -733,7 +733,7 @@ class EditAssignmentForm extends Component {
                       <Explanation id="canViewJudgeLogsExplanation">
                         <FormattedMessage
                           id="app.editAssignmentForm.canViewJudgeLogsExplanation"
-                          defaultMessage="If set, judge logs are visible to students. Please note that publishing the logs also provides means for the students to access the inputs which may not be desirable for some categories of exercises."
+                          defaultMessage="If set, judge logs are visible to students. Please note that publishing the logs also provides the students with a means to access the inputs, which may not be desirable for some categories of exercises."
                         />
                       </Explanation>
                     </span>
@@ -746,7 +746,7 @@ class EditAssignmentForm extends Component {
                       <Explanation id="canViewJudgeStdoutExplanation">
                         <FormattedMessage
                           id="app.editAssignmentForm.canViewJudgeStdoutExplanation"
-                          defaultMessage="If set, judge primary logs (stdout) are visible to students. Please note that publishing the logs also provides means for the students to access the inputs which may not be desirable for some categories of exercises."
+                          defaultMessage="If set, judge primary logs (stdout) are visible to students. Please note that publishing the logs also provides the students with a means to access the inputs, which may not be desirable for some categories of exercises."
                         />
                       </Explanation>
                     </span>
@@ -770,7 +770,7 @@ class EditAssignmentForm extends Component {
                       <Explanation id="canViewJudgeStderrExplanation" placement="top">
                         <FormattedMessage
                           id="app.editAssignmentForm.canViewJudgeStderrExplanation"
-                          defaultMessage="If set, judge secondary logs (stderr) are visible to students. Please note that publishing the logs also provides means for the students to access the inputs which may not be desirable for some categories of exercises."
+                          defaultMessage="If set, judge secondary logs (stderr) are visible to students. Please note that publishing the logs also provides the students with a means to access the inputs, which may not be desirable for some categories of exercises."
                         />
                       </Explanation>
                     </span>
@@ -787,7 +787,7 @@ class EditAssignmentForm extends Component {
                 label={
                   <FormattedMessage
                     id="app.editAssignmentForm.isBonus"
-                    defaultMessage="Assignment is bonus one and points from it are not included in students overall score"
+                    defaultMessage="Assignment is a bonus one and points from it are not included in the students' overall score"
                   />
                 }
               />
@@ -810,7 +810,7 @@ class EditAssignmentForm extends Component {
                     <Explanation id="isExamExplanation">
                       <FormattedMessage
                         id="app.editAssignmentForm.isExamExplanation"
-                        defaultMessage="Exam assignments are secured during examination periods so that they are not visible to students that have not yet lock themselves in the group. Furthermore, if an exam assignment has the deadline synced with the end of the exam, it is updated automatically when the end of exam changes."
+                        defaultMessage="Exam assignments are secured during examination periods so that they are not visible to students who have not yet locked themselves in the group. Furthermore, if an exam assignment has the deadline synced with the end of the exam, it is updated automatically when the end of the exam changes."
                       />
                     </Explanation>
                   </>
@@ -876,14 +876,14 @@ class EditAssignmentForm extends Component {
                     <>
                       <FormattedMessage
                         id="app.editAssignmentForm.sendNotification"
-                        defaultMessage="Send e-mail notification to students about new assignment"
+                        defaultMessage="Send e-mail notification to students about the new assignment"
                       />
 
                       {visibility === 'visibleFrom' && (
                         <Explanation id="sendNotificationInFutureExplain">
                           <FormattedMessage
                             id="app.editAssignmentForm.sendNotificationInFutureExplain"
-                            defaultMessage="The e-mail will be sent right after the assignment will actually become visible to students."
+                            defaultMessage="The e-mail will be sent right after the assignment actually becomes visible to students."
                           />
                         </Explanation>
                       )}
@@ -985,7 +985,7 @@ const validate = (
     errors._error = (
       <FormattedMessage
         id="app.editAssignmentForm.validation.emptyGroups"
-        defaultMessage="Please select one or more groups to assign exercise."
+        defaultMessage="Please select one or more groups to assign the exercise."
       />
     );
   }
@@ -1091,7 +1091,7 @@ const warn = (
           ['groups', key],
           <FormattedMessage
             id="app.editAssignmentForm.warnings.alreadyAssigned"
-            defaultMessage="The exercise has been already assigned in this group."
+            defaultMessage="The exercise has already been assigned in this group."
           />
         );
         alreadyAssigned = true;
@@ -1102,7 +1102,7 @@ const warn = (
       warnings._warning = (
         <FormattedMessage
           id="app.editAssignmentForm.warnings.alreadyAssignedGlobal"
-          defaultMessage="The exercise has been already assigned in some of the selected groups. It will be assigned again."
+          defaultMessage="The exercise has already been assigned in some of the selected groups. It will be assigned again."
         />
       );
     }

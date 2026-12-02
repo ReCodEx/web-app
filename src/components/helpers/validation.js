@@ -19,7 +19,7 @@ export const deadlineFutureLimit = moment().endOf('year').add(1, 'year');
 const messages = defineMessages({
   emptyDeadline: {
     id: 'app.deadlineValidation.emptyDeadline',
-    defaultMessage: 'Please fill the date and time of the deadline.',
+    defaultMessage: 'Please fill in the date and time of the deadline.',
   },
   invalidDateTime: {
     id: 'app.deadlineValidation.invalidDateTime',

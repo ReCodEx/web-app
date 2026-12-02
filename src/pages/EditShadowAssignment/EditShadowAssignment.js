@@ -144,7 +144,7 @@ class EditShadowAssignment extends Component {
                     <Col xs={12} sm className="text-body-secondary">
                       <FormattedMessage
                         id="app.editShadowAssignment.deleteAssignmentWarning"
-                        defaultMessage="Deleting shadow assignment will remove all student points as well."
+                        defaultMessage="Deleting a shadow assignment will remove all student points as well."
                       />
                     </Col>
                   </Row>

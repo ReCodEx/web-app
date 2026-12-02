@@ -38,7 +38,7 @@ const AssignmentMaxPoints = ({
             {maxPointsDeadlineInterpolation ? (
               <FormattedMessage
                 id="app.assignment.maxPointsInterpolationTooltip"
-                defaultMessage="Points between the deadlines are linearly changing towards the second limit"
+                defaultMessage="Points between the deadlines change linearly towards the second limit"
               />
             ) : (
               <FormattedMessage

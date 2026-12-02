@@ -79,7 +79,7 @@ class EditAssignmentLocalizedTextsForm extends Component {
         <Callout variant="info" icon={<WarningIcon />}>
           <FormattedMessage
             id="app.editAssignmentLocalizedTextsForm.localized.assignmentSyncInfo"
-            defaultMessage="Please note that the localized texts below are overwritten by the most recent data from the exercise when update of the assignment is invoked (if the exercise has been modified after the assignment). If you wish to make permanent changes, update the localized text in the exercise and then synchronize the assignment."
+            defaultMessage="Please note that the localized texts below are overwritten by the most recent data from the exercise when an update of the assignment is invoked (if the exercise has been modified after the assignment). If you wish to make permanent changes, update the localized text in the exercise and then synchronize the assignment."
           />
         </Callout>
 
@@ -152,7 +152,7 @@ const validate = ({ localizedTexts }) => {
       textErrors.name = (
         <FormattedMessage
           id="app.editAssignmentForm.validation.emptyName"
-          defaultMessage="Please fill the name of the assignment."
+          defaultMessage="Please fill in the name of the assignment."
         />
       );
     }
@@ -161,7 +161,7 @@ const validate = ({ localizedTexts }) => {
       textErrors.text = (
         <FormattedMessage
           id="app.editAssignmentForm.validation.localizedText.text"
-          defaultMessage="Please fill the description or provide an external link below."
+          defaultMessage="Please fill in the description or provide an external link below."
         />
       );
     }

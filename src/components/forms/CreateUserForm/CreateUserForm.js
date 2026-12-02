@@ -112,7 +112,7 @@ const CreateUserForm = ({
               <Explanation id="ignoreNameCollisionExplanation">
                 <FormattedMessage
                   id="app.inviteUserForm.ignoreNameCollisionExplanation"
-                  defaultMessage="Please, make sure the listed students are not the same person as the one you are inviting to prevent duplicate accounts in the system."
+                  defaultMessage="Please make sure the listed students are not the same person as the one you are inviting to prevent duplicate accounts in the system."
                 />
               </Explanation>
             </span>

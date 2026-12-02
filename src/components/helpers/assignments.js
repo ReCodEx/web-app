@@ -5,7 +5,7 @@ import Explanation from '../widgets/Explanation';
 
 const syncMessages = {
   files: <FormattedMessage id="app.assignment.syncExerciseFiles" defaultMessage="Exercise files" />,
-  fileLinks: <FormattedMessage id="app.assignment.syncFileLinks" defaultMessage="Files links" />,
+  fileLinks: <FormattedMessage id="app.assignment.syncFileLinks" defaultMessage="File links" />,
   exerciseTests: <FormattedMessage id="app.assignment.syncExerciseTests" defaultMessage="Exercise tests" />,
   localizedTexts: <FormattedMessage id="app.assignment.syncLocalizedTexts" defaultMessage="Localized texts" />,
   configurationType: (
@@ -30,7 +30,7 @@ const syncMessages = {
       <Explanation id="syncMergeJudgeLogs">
         <FormattedMessage
           id="app.exercise.mergeJudgeLogsExplanation"
-          defaultMessage="The merge flag indicates whether primary (stdout) and secondary (stderr) judge logs are are concatenated in one log (which should be default for built-in judges). If the logs are separated, the visibility of each part may be controlled individually in assignments. That might be helpful if you need to pass two separate logs from a custom judge (e.g., one is for students and one is for supervisors)."
+          defaultMessage="The merge flag indicates whether primary (stdout) and secondary (stderr) judge logs are concatenated in one log (which should be the default for built-in judges). If the logs are separated, the visibility of each part may be controlled individually in assignments. That might be helpful if you need to pass two separate logs from a custom judge (e.g., one is for students and one is for supervisors)."
         />
       </Explanation>
     </span>

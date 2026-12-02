@@ -48,7 +48,7 @@ const ReferenceSolutionsTableRow = ({
               tooltip={
                 <FormattedMessage
                   id="app.referenceSolutionTable.stillEvaluating"
-                  defaultMessage="Last submission is still evaluating"
+                  defaultMessage="Last submission is still being evaluated"
                 />
               }
             />

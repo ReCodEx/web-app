@@ -61,7 +61,7 @@ const EditUserSettingsForm = ({
       <Callout variant="warning">
         <FormattedMessage
           id="app.editUserSettings.emailStillNotVerifiedTitle"
-          defaultMessage="Your email address is not verified, so no notifications will be sent regardless your personal settings."
+          defaultMessage="Your email address is not verified, so no notifications will be sent regardless of your personal settings."
         />
       </Callout>
     )}

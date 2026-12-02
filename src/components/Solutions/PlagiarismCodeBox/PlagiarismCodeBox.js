@@ -403,7 +403,7 @@ class PlagiarismCodeBox extends Component {
                           this.state.fullWidth ? (
                             <FormattedMessage
                               id="app.solutionSourceCodes.restrictWidthTooltip"
-                              defaultMessage="Restrict the width of each column to the half of the screen."
+                              defaultMessage="Restrict the width of each column to half of the screen."
                             />
                           ) : (
                             <FormattedMessage

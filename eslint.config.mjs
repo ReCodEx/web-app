@@ -77,7 +77,7 @@ export default [{
       'import/no-named-as-default': 2,
       'react/no-did-update-set-state': 0,
       'react/display-name': 0,
-      quotes: [2, 'single'],
+      quotes: [2, 'single', { avoidEscape: true }],
       'jsx-quotes': [2, 'prefer-double'],
       'no-console': 1,
       'no-unused-vars': 2,

@@ -233,7 +233,7 @@ class EditTestsForm extends Component {
                         <Callout variant="info">
                           <FormattedMessage
                             id="app.editTestsForm.changeCalculatorModal.info"
-                            defaultMessage="When the scoring algorithm is changed, the score configuration is transformed into corresponding format. Transforming more generic configuration into more specific one may require some reduction or even reinitialization of the score configuration. Please note that the change is performed immediately and any configuration transformations cannot be undone."
+                            defaultMessage="When the scoring algorithm is changed, the score configuration is transformed into the corresponding format. Transforming a more generic configuration into a more specific one may require some reduction or even reinitialization of the score configuration. Please note that the change is performed immediately and any configuration transformations cannot be undone."
                           />
                         </Callout>
 
@@ -273,7 +273,7 @@ class EditTestsForm extends Component {
                             <WarningIcon gapRight={2} />
                             <FormattedMessage
                               id="app.editTestsForm.changeCalculatorModal.warningUniversalToWeighted"
-                              defaultMessage="Transformation of generic expression into weighted average may cause some reductions in the configuration."
+                              defaultMessage="Transformation of a generic expression into a weighted average may cause some reductions in the configuration."
                             />
                           </p>
                         )}
@@ -371,20 +371,20 @@ const validate = ({ tests }) => {
     const testErrors = {};
     if (!test.name || test.name === '') {
       testErrors.name = (
-        <FormattedMessage id="app.editTestsForm.validation.testName" defaultMessage="Please fill test name." />
+        <FormattedMessage id="app.editTestsForm.validation.testName" defaultMessage="Please fill in the test name." />
       );
     } else if (!test.name.match(/^[-a-zA-Z0-9_()[\].! ]+$/)) {
       testErrors.name = (
         <FormattedMessage
           id="app.editTestsForm.validation.testNameInvalidCharacters"
-          defaultMessage="The test name contains invalid characters. The test name must follow certain restrictions since it is used as a name of directory."
+          defaultMessage="The test name contains invalid characters. The test name must follow certain restrictions since it is used as a directory name."
         />
       );
     } else if (knownTests.has(test.name)) {
       testErrors.name = (
         <FormattedMessage
           id="app.editTestsForm.validation.testNameTaken"
-          defaultMessage="This name is taken, please fill different one."
+          defaultMessage="This name is taken, please fill in a different one."
         />
       );
     } else {

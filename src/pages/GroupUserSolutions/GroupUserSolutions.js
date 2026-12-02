@@ -412,7 +412,7 @@ class GroupUserSolutions extends Component {
         resource={[group, currentUser]}
         icon={<UserIcon />}
         title={
-          <FormattedMessage id="app.groupUserSolutions.title" defaultMessage="All Submissions of Selected User" />
+          <FormattedMessage id="app.groupUserSolutions.title" defaultMessage="All Submissions of the Selected User" />
         }>
         {(group, currentUser) =>
           hasPermissions(group, 'viewAssignments') ? (

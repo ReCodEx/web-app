@@ -34,7 +34,7 @@ const SharedExerciseAssignmentLocalizedFields = ({ prefix, enabled, previewPrepr
           <Explanation id="exercise-text-explanation">
             <FormattedMessage
               id="app.editAssignmentForm.localized.completeDescriptionExplanation"
-              defaultMessage="The text should contain everything the user needs to solve this exercise. You can use exercise file link keys in the text (%%link-key%%) which will be replaced with proper URLs for file downloads in after Markdown rendering. Double-click the text below to open the editor dialog."
+              defaultMessage="The text should contain everything the user needs to solve this exercise. You can use exercise file link keys in the text (%%link-key%%) which will be replaced with proper URLs for file downloads after Markdown rendering. Double-click the text below to open the editor dialog."
             />
           </Explanation>
         </>
@@ -55,7 +55,7 @@ const SharedExerciseAssignmentLocalizedFields = ({ prefix, enabled, previewPrepr
           <Explanation id="exercise-link-explanation">
             <FormattedMessage
               id="app.editAssignmentForm.localized.linkExplanation"
-              defaultMessage="An URL pointing to an external Markdown document containing the complete exercise description. If the document is accessible in the cross-site mode, ReCodEx will use it to download and render the description seamlessly. If you wish to emphasize, this is a link and visualize it as such, consider using a Markdown link in the 'Complete description' field above."
+              defaultMessage="A URL pointing to an external Markdown document containing the complete exercise description. If the document is accessible in the cross-site mode, ReCodEx will use it to download and render the description seamlessly. If you wish to emphasize that this is a link and visualize it as such, consider using a Markdown link in the 'Complete description' field above."
             />
           </Explanation>
         </>

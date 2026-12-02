@@ -52,7 +52,7 @@ const validateCustomJudge = value =>
   !value || value.trim() === '' ? (
     <FormattedMessage
       id="app.editExerciseSimpleConfigForm.validation.customJudge"
-      defaultMessage="Please, select the custom judge binary for this test or use one of the standard judges instead."
+      defaultMessage="Please select the custom judge binary for this test or use one of the standard judges instead."
     />
   ) : undefined;
 
@@ -162,7 +162,7 @@ const EditExerciseSimpleConfigTestJudge = ({
               <Explanation id={`${test}.judge-args-explanation`}>
                 <FormattedMessage
                   id="app.editExerciseSimpleConfigTests.argumentsExplanation"
-                  defaultMessage="Please, place individual arguments into individual input boxes. Any whitespace inside the input box will be treated as a regular part of the argument value (not as a separator of arguments)."
+                  defaultMessage="Please place individual arguments into individual input boxes. Any whitespace inside the input box will be treated as a regular part of the argument value (not as a separator of arguments)."
                 />
               </Explanation>
             </>
@@ -178,7 +178,7 @@ const EditExerciseSimpleConfigTestJudge = ({
             question={
               <FormattedMessage
                 id="app.editExerciseConfigForm.smartFillJudge.yesNoQuestion"
-                defaultMessage="Do you really wish to overwrite judge configuration of all subsequent tests using the first test as a template? Files will be paired to individual test configurations by a heuristics based on matching name substrings."
+                defaultMessage="Do you really wish to overwrite judge configuration of all subsequent tests using the first test as a template? Files will be paired to individual test configurations by a heuristic based on matching name substrings."
               />
             }>
             <Button variant={'primary'} size="xs" disabled={Boolean(testErrors)}>

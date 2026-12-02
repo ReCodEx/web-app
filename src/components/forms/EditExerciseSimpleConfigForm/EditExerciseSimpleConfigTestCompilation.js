@@ -170,7 +170,7 @@ class EditExerciseSimpleConfigTestCompilation extends Component {
                                             <Explanation id={`${test}.compile-args-explanation.${env.id}`}>
                                               <FormattedMessage
                                                 id="app.editExerciseSimpleConfigTests.compilationArgumentsExplanation"
-                                                defaultMessage="Please, place individual arguments into individual input boxes. Any whitespace inside the input box will be treated as a regular part of the argument value (not as a separator of arguments). These arguments will be appended after the default arguments set in the compilation pipeline."
+                                                defaultMessage="Please place individual arguments into individual input boxes. Any whitespace inside the input box will be treated as a regular part of the argument value (not as a separator of arguments). These arguments will be appended after the default arguments set in the compilation pipeline."
                                               />
                                             </Explanation>
 
@@ -299,7 +299,7 @@ class EditExerciseSimpleConfigTestCompilation extends Component {
                                         <Explanation id={`${test}.exec-targets-explanation`}>
                                           <FormattedMessage
                                             id="app.editExerciseSimpleConfigTests.successExitCodesExplanation"
-                                            defaultMessage="List of exit codes that are accepted as successful completion of tested solution. Exit codes are separated by commas, ranges of codes may be specified using dash '-' (e.g., '1, 3, 5-7'). Zero is the default accepted exit code."
+                                            defaultMessage="List of exit codes that are accepted as successful completion of the tested solution. Exit codes are separated by commas, ranges of codes may be specified using dash '-' (e.g., '1, 3, 5-7'). Zero is the default accepted exit code."
                                           />
                                         </Explanation>
                                       </>
@@ -324,7 +324,7 @@ class EditExerciseSimpleConfigTestCompilation extends Component {
                   question={
                     <FormattedMessage
                       id="app.editExerciseConfigForm.smartFillCompilation.yesNoQuestion"
-                      defaultMessage="Do you really wish to overwrite compilation and execution configuration of all subsequent tests using the first test as a template? Files will be paired to individual test configurations by a heuristics based on matching name substrings."
+                      defaultMessage="Do you really wish to overwrite compilation and execution configuration of all subsequent tests using the first test as a template? Files will be paired to individual test configurations by a heuristic based on matching name substrings."
                     />
                   }>
                   <Button variant="primary" size="xs" disabled={Boolean(testErrors)}>

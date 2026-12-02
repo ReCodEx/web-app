@@ -138,7 +138,7 @@ class ExerciseAssignments extends Component {
       <Page
         icon={<AssignmentsIcon />}
         title={
-          <FormattedMessage id="app.exerciseAssignments.title" defaultMessage="Group Assignments of The Exercise" />
+          <FormattedMessage id="app.exerciseAssignments.title" defaultMessage="Group Assignments of the Exercise" />
         }
         resource={exercise}>
         {exercise => (
@@ -212,7 +212,7 @@ class ExerciseAssignments extends Component {
                                 <Callout variant="info">
                                   <FormattedMessage
                                     id="app.exercise.assignToGroup"
-                                    defaultMessage="Here, you can assign this exercise simultaneously to multiple groups under your supervision. The exercise can also be assigned from within the groups individually. Please note that an exercise may be assigned multiple times in a group, so beware accidental repetitive assignment."
+                                    defaultMessage="Here, you can assign this exercise simultaneously to multiple groups under your supervision. The exercise can also be assigned from within the groups individually. Please note that an exercise may be assigned multiple times in a group, so beware of accidental repetitive assignment."
                                   />
                                 </Callout>
 

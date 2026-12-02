@@ -34,7 +34,7 @@ const commonMessages = defineMessages({
   },
   noEnvironments: {
     id: 'app.submitSolution.noEnvironments',
-    defaultMessage: 'Uploaded files do not meet criteria of any allowed runtime environment.',
+    defaultMessage: 'Uploaded files do not meet the criteria of any allowed runtime environment.',
   },
   entryPoint: {
     id: 'app.submitSolution.entryPoint',
@@ -48,7 +48,7 @@ const commonMessages = defineMessages({
   emptyNoteSubmitConfirm: {
     id: 'app.submitSolution.emptyNoteSubmitConfirm',
     defaultMessage:
-      'The description is empty. Reference solutions are strongly encouraged to be labeled with relevant descriptions. Do you really wish to proceed with submit?',
+      'The description is empty. Reference solutions are strongly encouraged to be labeled with relevant descriptions. Do you really wish to proceed with the submission?',
   },
   resetForm: {
     id: 'generic.reset',
@@ -61,12 +61,12 @@ const commonMessages = defineMessages({
   instructions: {
     id: 'app.submitSolution.instructions',
     defaultMessage:
-      'You must attach at least one file with source code and wait, until all your files are uploaded to the server. If there is a problem uploading any of the files, check the name of the file. The name MUST NOT contain non-standard characters (like UTF-8 ones). Then try to upload it again.',
+      'You must attach at least one file with source code and wait until all your files are uploaded to the server. If there is a problem uploading any of the files, check the name of the file. The name MUST NOT contain non-standard characters (like UTF-8 ones). Then try to upload it again.',
   },
   submissionRejected: {
     id: 'app.submitSolution.submitFailed',
     defaultMessage:
-      'Submission was rejected by the server. This usually means you have uploaded incorrect files - do your files have name with ASCII characters only and proper file type extensions? If you cannot submit the solution and there is no obvious reason, contact your supervisor to sort things out.',
+      'Submission was rejected by the server. This usually means you have uploaded incorrect files - do your files have names with ASCII characters only and proper file type extensions? If you cannot submit the solution and there is no obvious reason, contact your supervisor to sort things out.',
   },
   submitButton: {
     id: 'generic.submit',
@@ -262,7 +262,7 @@ class SubmitSolution extends Component {
                       <p className="small text-body-secondary mt-3">
                         <FormattedMessage
                           id="app.submitSolution.linkToWiki"
-                          defaultMessage="Select the right environment, under which you wish to submit your solution. You may find more information about the environments at our <a>wiki page</a>."
+                          defaultMessage="Select the right environment under which you wish to submit your solution. You may find more information about the environments on our <a>wiki page</a>."
                           values={{
                             a: contents => (
                               <a href={environmentsHelpUrl} target="_blank" rel="noreferrer">

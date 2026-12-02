@@ -80,7 +80,7 @@ const showTimeResults = (
                 tooltip={
                   <FormattedMessage
                     id="app.submissions.testResultsTable.wallTimeExplain"
-                    defaultMessage="Wall time (real-time measured by external clock)"
+                    defaultMessage="Wall time (real time measured by an external clock)"
                   />
                 }
               />
@@ -220,7 +220,7 @@ const TestResultsTableRow = ({
             <Explanation id={`exit-code-expl-${testName}`} placement="bottom">
               <FormattedMessage
                 id="app.submissions.testResultsTable.exitCodeExplanation"
-                defaultMessage="Usually, exit code 0 is treated as success and non-zero codes as errors. This exercise have specified alternative exit codes that are treated as a success of the executed solution."
+                defaultMessage="Usually, exit code 0 is treated as success and non-zero codes as errors. This exercise has specified alternative exit codes that are treated as a success of the executed solution."
               />
             </Explanation>
           )}

@@ -56,7 +56,7 @@ const EditExerciseForm = ({
   return (
     <FormBox
       id="texts-form"
-      title={<FormattedMessage id="app.editExerciseForm.title" defaultMessage="Texts and Settings of The Exercise" />}
+      title={<FormattedMessage id="app.editExerciseForm.title" defaultMessage="Texts and Settings of the Exercise" />}
       succeeded={submitSucceeded}
       dirty={dirty}
       footer={
@@ -177,7 +177,7 @@ const EditExerciseForm = ({
                 <Explanation id="mergeJudgeLogsExplanation">
                   <FormattedMessage
                     id="app.exercise.mergeJudgeLogsExplanation"
-                    defaultMessage="The merge flag indicates whether primary (stdout) and secondary (stderr) judge logs are are concatenated in one log (which should be default for built-in judges). If the logs are separated, the visibility of each part may be controlled individually in assignments. That might be helpful if you need to pass two separate logs from a custom judge (e.g., one is for students and one is for supervisors)."
+                    defaultMessage="The merge flag indicates whether primary (stdout) and secondary (stderr) judge logs are concatenated in one log (which should be the default for built-in judges). If the logs are separated, the visibility of each part may be controlled individually in assignments. That might be helpful if you need to pass two separate logs from a custom judge (e.g., one is for students and one is for supervisors)."
                   />
                 </Explanation>
               </span>
@@ -200,7 +200,7 @@ const EditExerciseForm = ({
                 <Explanation id="isPublicExplanation">
                   <FormattedMessage
                     id="app.exercise.isPublicExplanation"
-                    defaultMessage="Public exercise is visible to all supervisors in its home groups and respective nested groups. Private (not public) exercise is visible to the author only."
+                    defaultMessage="A public exercise is visible to all supervisors in its home groups and respective nested groups. A private (not public) exercise is visible to the author only."
                   />
                 </Explanation>
               </span>
@@ -218,7 +218,7 @@ const EditExerciseForm = ({
                 <Explanation id="isLockedExplanation">
                   <FormattedMessage
                     id="app.exercise.isLockedExplanation"
-                    defaultMessage="Locked exercises cannot be assigned in groups. It is recommended to keep the assignment locked until it is properly tested by reference solutions, especially if it is also public."
+                    defaultMessage="Locked exercises cannot be assigned in groups. It is recommended to keep the exercise locked until it is properly tested by reference solutions, especially if it is also public."
                   />
                 </Explanation>
               </span>
@@ -255,7 +255,7 @@ const validate = ({ difficulty, localizedTexts }) => {
       textErrors.name = (
         <FormattedMessage
           id="app.editExerciseForm.validation.emptyName"
-          defaultMessage="Please fill the name of the exercise."
+          defaultMessage="Please fill in the name of the exercise."
         />
       );
     }
@@ -264,7 +264,7 @@ const validate = ({ difficulty, localizedTexts }) => {
       textErrors.text = (
         <FormattedMessage
           id="app.editAssignmentForm.validation.localizedText.text"
-          defaultMessage="Please fill the description or provide an external link below."
+          defaultMessage="Please fill in the description or provide an external link below."
         />
       );
     }

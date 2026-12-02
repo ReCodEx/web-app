@@ -129,7 +129,7 @@ class Archive extends Component {
             title={
               <FormattedMessage
                 id="app.archive.archivedGroups"
-                defaultMessage="All Groups Including The Archived Ones"
+                defaultMessage="All Groups Including the Archived Ones"
               />
             }
             unlimitedHeight>

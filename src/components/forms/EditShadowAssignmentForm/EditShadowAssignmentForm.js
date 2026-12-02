@@ -126,7 +126,7 @@ const EditShadowAssignmentForm = ({
               label={
                 <FormattedMessage
                   id="app.editShadowAssignmentForm.isBonus"
-                  defaultMessage="Shadow assignment is bonus one and points from it are not included in students overall score"
+                  defaultMessage="Shadow assignment is a bonus one and points from it are not included in the students' overall score"
                 />
               }
             />
@@ -152,7 +152,7 @@ const EditShadowAssignmentForm = ({
                 label={
                   <FormattedMessage
                     id="app.editShadowAssignmentForm.sendNotification"
-                    defaultMessage="Send e-mail notification to students about new shadow assignment"
+                    defaultMessage="Send e-mail notification to students about the new shadow assignment"
                   />
                 }
               />
@@ -191,7 +191,7 @@ const validate = ({ localizedTexts }) => {
       textErrors.name = (
         <FormattedMessage
           id="app.editAssignmentForm.validation.emptyName"
-          defaultMessage="Please fill the name of the assignment."
+          defaultMessage="Please fill in the name of the assignment."
         />
       );
     }

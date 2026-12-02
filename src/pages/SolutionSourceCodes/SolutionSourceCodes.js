@@ -348,7 +348,7 @@ class SolutionSourceCodes extends Component {
               <Callout variant="warning" icon={<PlagiarismIcon />}>
                 <FormattedMessage
                   id="app.solution.suspectedPlagiarismWarning"
-                  defaultMessage="Similar solutions have been detected, the solution is suspected of being a plagiarism. Details can be found on 'Similarities' page."
+                  defaultMessage="Similar solutions have been detected, the solution is suspected of being a plagiarism. Details can be found on the 'Similarities' page."
                 />
               </Callout>
             )}
@@ -611,7 +611,7 @@ class SolutionSourceCodes extends Component {
                                     {this.state.mappingDialogOpenFile && (
                                       <FormattedMessage
                                         id="app.solutionSourceCodes.mappingModal.explain"
-                                        defaultMessage="Select a file from second solution that will be compared with ''<code>{name}</code>'' file from the first solution. Note that changing a mapping between two files may affect how other files are mapped."
+                                        defaultMessage="Select a file from the second solution that will be compared with ''<code>{name}</code>'' file from the first solution. Note that changing a mapping between two files may affect how other files are mapped."
                                         values={{
                                           name: this.state.mappingDialogOpenFile.name,
                                           code: contents => (
@@ -713,7 +713,7 @@ class SolutionSourceCodes extends Component {
                 <InsetPanel>
                   <FormattedMessage
                     id="app.solutionSourceCodes.diffModal.explain"
-                    defaultMessage="When second solution is selected for comparison from the table below, the differences of the corresponding files will be displayed in a two-column views. The current solution will be displayed on the left, the second solution on the right."
+                    defaultMessage="When a second solution is selected for comparison from the table below, the differences of the corresponding files will be displayed in a two-column view. The current solution will be displayed on the left, the second solution on the right."
                   />
                 </InsetPanel>
                 <Tabs defaultActiveKey="user-solutions" id="solution-sources-modal-tabs">

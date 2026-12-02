@@ -56,7 +56,7 @@ const MemberGroupsDropdown = ({ groupId = null, memberGroups }) => (
       <DropdownFragment
         groupId={groupId}
         groups={memberGroups.student}
-        title={<FormattedMessage id="app.memberGroups.asStudent" defaultMessage="Groups you are member of" />}
+        title={<FormattedMessage id="app.memberGroups.asStudent" defaultMessage="Groups you are a member of" />}
         icon={<UserIcon gapRight={2} />}
       />
 

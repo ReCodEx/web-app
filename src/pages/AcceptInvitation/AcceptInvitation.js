@@ -36,7 +36,7 @@ const AcceptInvitation = ({ acceptInvitation, links: { DASHBOARD_URI } }) => {
         <InsetPanel>
           <FormattedMessage
             id="app.acceptInvitation.welcome"
-            defaultMessage="Congratulations, you have been invited to ReCodEx! You can create a local account by completing the registration process below. Your profile information are already filled in and cannot be changed. You only need to set a password for your new account."
+            defaultMessage="Congratulations, you have been invited to ReCodEx! You can create a local account by completing the registration process below. Your profile information is already filled in and cannot be changed. You only need to set a password for your new account."
           />
         </InsetPanel>
 

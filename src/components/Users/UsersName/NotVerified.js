@@ -23,7 +23,7 @@ const NotVerified = ({ userId, currentUserId }) => {
             <p>
               <FormattedMessage
                 id="app.usersName.notVerified.description"
-                defaultMessage="This user has not verified his/her email address via an activation link he has received to his email address."
+                defaultMessage="This user has not verified his/her email address via an activation link sent to that address."
               />
             </p>
             {userId === currentUserId && (

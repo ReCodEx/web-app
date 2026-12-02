@@ -124,7 +124,7 @@ const ForkExerciseForm = ({
                     confirmQuestion={
                       <FormattedMessage
                         id="app.forkExerciseForm.confirmSubmit"
-                        defaultMessage="Fork process will create another copy of the exercise. This only make sense if you need to create a different exercise and you do not want to start from scratch. Please, do not fork exercises just to attach them to a different groups of residence. Are you sure you would like to proceed with forking?"
+                        defaultMessage="Fork process will create another copy of the exercise. This only makes sense if you need to create a different exercise and you do not want to start from scratch. Please do not fork exercises just to attach them to different groups of residence. Are you sure you would like to proceed with forking?"
                       />
                     }
                     messages={{

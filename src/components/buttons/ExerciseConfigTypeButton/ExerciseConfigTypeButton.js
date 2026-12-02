@@ -12,7 +12,7 @@ const ExerciseConfigTypeButton = ({
   question = (
     <FormattedMessage
       id="app.exerciseConfigTypeButton.confirm"
-      defaultMessage="This operation may not be simply reversed, since the configuration type can be changed only under certain conditions. Do you wish to proceed?"
+      defaultMessage="This operation cannot be simply reversed, since the configuration type can be changed only under certain conditions. Do you wish to proceed?"
     />
   ),
   ...props

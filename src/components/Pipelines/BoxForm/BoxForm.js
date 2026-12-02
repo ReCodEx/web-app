@@ -300,7 +300,7 @@ const validate = (
   const boxType = type && boxTypes[type];
   if (!boxType) {
     errors.type = (
-      <FormattedMessage id="app.pipelines.boxForm.missingType" defaultMessage="You must select type of the box." />
+      <FormattedMessage id="app.pipelines.boxForm.missingType" defaultMessage="You must select the type of the box." />
     );
   } else {
     // Check that associated variables match the prescribed port types
@@ -315,7 +315,7 @@ const validate = (
             [ports, encodeId(portName)],
             <FormattedMessage
               id="app.pipelines.boxesTable.wrongVariableType"
-              defaultMessage="Associated variable is of <code>{type}</code>, but <code>{descType}</code> type is required."
+              defaultMessage="Associated variable is of <code>{type}</code> type, but <code>{descType}</code> type is required."
               values={{
                 type: variable.type,
                 descType: boxType[ports][portName].type,

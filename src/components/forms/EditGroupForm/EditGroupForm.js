@@ -122,7 +122,7 @@ const EditGroupForm = ({
                   <Explanation id="isPublic">
                     <FormattedMessage
                       id="app.createGroup.isPublic.explanation"
-                      defaultMessage="Everyone can see and join this group (only superadmin can make group public)."
+                      defaultMessage="Everyone can see and join this group (only a superadmin can make a group public)."
                     />
                   </Explanation>
                 </>
@@ -240,12 +240,12 @@ const EditGroupForm = ({
                 <>
                   <FormattedMessage
                     id="app.createGroup.hasThreshold"
-                    defaultMessage="Students require certain number of points to complete the course"
+                    defaultMessage="Students require a certain number of points to complete the course"
                   />
                   <Explanation id="hasThreshold">
                     <FormattedMessage
                       id="app.createGroup.hasThreshold.explanation"
-                      defaultMessage="The required amount of points can be specified relatively (percentage of total sum of points) or as an absolute point limit. Only one of these values should be specified."
+                      defaultMessage="The required amount of points can be specified relatively (percentage of the total sum of points) or as an absolute point limit. Only one of these values should be specified."
                     />
                   </Explanation>
                 </>
@@ -340,7 +340,7 @@ const validate = ({ localizedTexts }) => {
       textErrors.name = (
         <FormattedMessage
           id="app.editGroupForm.validation.emptyName"
-          defaultMessage="Please fill the name of the group."
+          defaultMessage="Please fill in the name of the group."
         />
       );
     }

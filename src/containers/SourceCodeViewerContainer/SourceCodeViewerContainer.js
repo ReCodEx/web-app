@@ -184,7 +184,7 @@ class SourceCodeViewerContainer extends Component {
                     <p>
                       <FormattedMessage
                         id="app.sourceCodeViewer.utf8Warning"
-                        defaultMessage="The source file is not a valid UTF-8 file. Some characters may be displayed incorrectly. Use the download button to see unaltered source file."
+                        defaultMessage="The source file is not a valid UTF-8 file. Some characters may be displayed incorrectly. Use the download button to see the unaltered source file."
                       />
                     </p>
                   )}

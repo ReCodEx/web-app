@@ -53,7 +53,7 @@ const EditExerciseSimpleConfigTestExtraFiles = ({
           question={
             <FormattedMessage
               id="app.editExerciseConfigForm.smartFillCompilation.yesNoQuestion"
-              defaultMessage="Do you really wish to overwrite compilation and execution configuration of all subsequent tests using the first test as a template? Files will be paired to individual test configurations by a heuristics based on matching name substrings."
+              defaultMessage="Do you really wish to overwrite compilation and execution configuration of all subsequent tests using the first test as a template? Files will be paired to individual test configurations by a heuristic based on matching name substrings."
             />
           }>
           <Button variant="primary" size="xs" disabled={Boolean(testErrors)}>

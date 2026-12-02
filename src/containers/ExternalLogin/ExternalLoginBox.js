@@ -139,7 +139,7 @@ class ExternalLoginBox extends Component {
           <p>
             <FormattedMessage
               id="app.externalLogin.description"
-              defaultMessage='Sign-in into ReCodEx using external authentication service "{name}". If you do not have an account in ReCodEx, it will attempt to create one. If you do have a local account, it will be associated with your external identity if both have the same e-mail address.'
+              defaultMessage='Sign in to ReCodEx using the external authentication service "{name}". If you do not have an account in ReCodEx, it will attempt to create one. If you do have a local account, it will be associated with your external identity if both have the same e-mail address.'
               values={{ name }}
             />
           </p>
@@ -147,7 +147,7 @@ class ExternalLoginBox extends Component {
             <p>
               <FormattedMessage
                 id="app.externalLogin.help"
-                defaultMessage="In case of any problems, <a>contact the support</a>."
+                defaultMessage="In case of any problems, <a>contact support</a>."
                 values={{
                   a: contents => (
                     <a href={helpUrl}>
@@ -167,7 +167,7 @@ class ExternalLoginBox extends Component {
               <Explanation id="loginForm.shortSession">
                 <FormattedMessage
                   id="app.loginForm.short.explanation"
-                  defaultMessage="Use short session on public computers to reduce the risk of unauthorized access to your account (if you forget to log out)."
+                  defaultMessage="Use a short session on public computers to reduce the risk of unauthorized access to your account (if you forget to log out)."
                 />
               </Explanation>
             </NiceCheckbox>

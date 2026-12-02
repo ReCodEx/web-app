@@ -28,7 +28,7 @@ const PipelineFilesTableContainer = ({ pipeline, exerciseFiles, loadFiles, addFi
     description={
       <FormattedMessage
         id="app.pipelineFilesTable.description"
-        defaultMessage="Additional files which can be referenced as remote file in pipeline configuration."
+        defaultMessage="Additional files which can be referenced as remote files in the pipeline configuration."
       />
     }
     HeaderComponent={ExerciseFilesTableHeaderRow}

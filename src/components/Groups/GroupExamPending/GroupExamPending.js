@@ -180,7 +180,7 @@ class GroupExamPending extends Component {
                       <InfoIcon gapRight={2} />
                       <FormattedMessage
                         id="app.groupExams.pending.teacherInfo"
-                        defaultMessage="The exam assignments are currently visible only to students who have lock themselves in the group. "
+                        defaultMessage="The exam assignments are currently visible only to students who have locked themselves in the group."
                       />
                     </p>
                     <p>

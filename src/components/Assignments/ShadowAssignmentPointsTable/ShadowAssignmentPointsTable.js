@@ -304,7 +304,7 @@ const warn = ({ points }, { maxPoints }) => {
       warnings._warning = (
         <FormattedMessage
           id="app.editShadowAssignmentPointsForm.validation.pointsOutOfRange"
-          defaultMessage="Points are out of regular range. Regular score for this assignment is between 0 and {maxPoints}."
+          defaultMessage="Points are out of the regular range. The regular score for this assignment is between 0 and {maxPoints}."
           values={{ maxPoints }}
         />
       );

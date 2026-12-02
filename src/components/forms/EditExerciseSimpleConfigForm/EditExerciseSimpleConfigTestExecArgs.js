@@ -29,7 +29,7 @@ const EditExerciseSimpleConfigTestExecArgs = ({ smartFillArgs, test, testErrors,
           <Explanation id={`${test}.run-args-explanation`}>
             <FormattedMessage
               id="app.editExerciseSimpleConfigTests.argumentsExplanation"
-              defaultMessage="Please, place individual arguments into individual input boxes. Any whitespace inside the input box will be treated as a regular part of the argument value (not as a separator of arguments)."
+              defaultMessage="Please place individual arguments into individual input boxes. Any whitespace inside the input box will be treated as a regular part of the argument value (not as a separator of arguments)."
             />
           </Explanation>
         </>

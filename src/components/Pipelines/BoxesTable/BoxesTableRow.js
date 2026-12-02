@@ -145,7 +145,7 @@ const BoxesTablePortsFragment = ({ box, port, variables, selectedVariable, assig
                   tooltip={
                     <FormattedMessage
                       id="app.pipelines.boxesTable.wrongVariableType"
-                      defaultMessage="Associated variable is of <code>{type}</code>, but <code>{descType}</code> type is required."
+                      defaultMessage="Associated variable is of <code>{type}</code> type, but <code>{descType}</code> type is required."
                       values={{
                         type: variables[port.value],
                         descType: port.prescribedType,
@@ -176,7 +176,7 @@ const BoxesTablePortsFragment = ({ box, port, variables, selectedVariable, assig
                 tooltip={
                   <FormattedMessage
                     id="app.pipelines.boxesTable.createNewVariable"
-                    defaultMessage="Create new variable and associate it with this port."
+                    defaultMessage="Create a new variable and associate it with this port."
                   />
                 }
               />

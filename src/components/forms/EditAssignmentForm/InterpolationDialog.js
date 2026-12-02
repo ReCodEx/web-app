@@ -68,7 +68,7 @@ const InterpolationDialog = ({
           <InsetPanel>
             <FormattedMessage
               id="app.editAssignmentForm.interpolationDialog.explanationText"
-              defaultMessage="This helper allows you to set the second deadline and associated second points limit using decrease interval. The interval represents relative amount of time in which the actual points limit changes by one towards the second limit. For example, if you wish to penalize late submission by removing 1 point for every hour of delay, simply set the interval to 1:00 and let this helper calculate the exact second deadline."
+              defaultMessage="This helper allows you to set the second deadline and the associated second points limit using a decrease interval. The interval represents a relative amount of time in which the actual points limit changes by one towards the second limit. For example, if you wish to penalize late submissions by removing 1 point for every hour of delay, simply set the interval to 1:00 and let this helper calculate the exact second deadline."
             />
           </InsetPanel>
           <Form>

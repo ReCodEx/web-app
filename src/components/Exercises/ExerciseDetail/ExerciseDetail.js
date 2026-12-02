@@ -208,7 +208,7 @@ const ExerciseDetail = ({
             <Explanation id="solutionFilesLimit">
               <FormattedMessage
                 id="app.assignment.solutionFilesLimitExplanation"
-                defaultMessage="The restrictions may limit maximal number of submitted files and their total size."
+                defaultMessage="The restrictions may limit the maximal number of submitted files and their total size."
               />
             </Explanation>
           </th>

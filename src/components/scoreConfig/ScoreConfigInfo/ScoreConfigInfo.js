@@ -42,7 +42,7 @@ const ScoreConfigInfo = ({ scoreConfig, testResults, canResubmit = false }) => {
           <p>
             <FormattedMessage
               id="app.scoreConfigInfo.missing"
-              defaultMessage="The submission was evaluated before this feature was implemented. The overall correctness must have been computed as (possibly weighted) average of individual tests."
+              defaultMessage="The submission was evaluated before this feature was implemented. The overall correctness must have been computed as a (possibly weighted) average of individual tests."
             />
           </p>
           {canResubmit && (

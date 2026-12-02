@@ -61,7 +61,7 @@ class FAQ extends Component {
             <Callout variant="warning">
               <FormattedMessage
                 id="app.faq.loadError"
-                defaultMessage="FAQ content could not be loaded. Possibly due to the misconfiguration of the application."
+                defaultMessage="FAQ content could not be loaded, possibly due to a misconfiguration of the application."
               />
             </Callout>
           )}

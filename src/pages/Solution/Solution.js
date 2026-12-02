@@ -161,7 +161,7 @@ class Solution extends Component {
                 <Callout variant="warning" icon={<PlagiarismIcon />}>
                   <FormattedMessage
                     id="app.solution.suspectedPlagiarismWarning"
-                    defaultMessage="Similar solutions have been detected, the solution is suspected of being a plagiarism. Details can be found on 'Similarities' page."
+                    defaultMessage="Similar solutions have been detected, the solution is suspected of being a plagiarism. Details can be found on the 'Similarities' page."
                   />
                 </Callout>
               )}
@@ -249,7 +249,7 @@ class Solution extends Component {
                     <Callout variant="info">
                       <FormattedMessage
                         id="app.solution.reviewPendingAbout"
-                        defaultMessage="The solution is currently under review. Please, do not forget to close the review when you are done since the author does not see the comments until the review is closed."
+                        defaultMessage="The solution is currently under review. Please do not forget to close the review when you are done since the author does not see the comments until the review is closed."
                       />
                     </Callout>
                   )}

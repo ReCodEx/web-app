@@ -31,7 +31,7 @@ const ScoreConfigInfoWeighted = ({ scoreConfig, testResults }) => {
       <p>
         <FormattedMessage
           id="app.scoreCalculators.weighted.description"
-          defaultMessage="The overall correctness is computed as weighted average of the individual test results."
+          defaultMessage="The overall correctness is computed as a weighted average of the individual test results."
         />
       </p>
 

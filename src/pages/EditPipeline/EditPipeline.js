@@ -181,7 +181,7 @@ class EditPipeline extends Component {
                     <Col xs={12} sm className="text-body-secondary">
                       <FormattedMessage
                         id="app.editPipeline.deleteWarning"
-                        defaultMessage="Deleting an pipeline will break all exercises using the pipeline."
+                        defaultMessage="Deleting a pipeline will break all exercises using the pipeline."
                       />
                     </Col>
                   </Row>

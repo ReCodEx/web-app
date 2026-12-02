@@ -56,7 +56,7 @@ const GroupInvitationForm = ({
                   <Explanation id="expire-at">
                     <FormattedMessage
                       id="app.groupInvitationForm.expireAtExplanation"
-                      defaultMessage="An invitation link will be still recognized by ReCodEx after the expiration date, but the students will not be allowed to use it."
+                      defaultMessage="An invitation link will still be recognized by ReCodEx after the expiration date, but the students will not be allowed to use it."
                     />
                   </Explanation>
                 </>

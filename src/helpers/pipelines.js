@@ -194,7 +194,7 @@ const validateNamesAreSet = (boxes, variables, errors) => {
     errors.push(
       <FormattedMessage
         id="app.pipelines.validation.someBoxesWithoutName"
-        defaultMessage="At least one box does not have properly filled name."
+        defaultMessage="At least one box does not have a properly filled name."
       />
     );
   }
@@ -212,7 +212,7 @@ const validateNamesAreSet = (boxes, variables, errors) => {
     errors.push(
       <FormattedMessage
         id="app.pipelines.validation.someVariablesWithoutName"
-        defaultMessage="At least one variables does not have properly filled name."
+        defaultMessage="At least one variable does not have a properly filled name."
       />
     );
   }
@@ -268,7 +268,7 @@ const validatePortVariable = (boxName, ports, portName, port, variablesIndex, er
     errors.push(
       <FormattedMessage
         id="app.pipelines.validation.portVariableTypeMismatch"
-        defaultMessage="Port <code>{boxName}.{ports}.{portName}</code> has attached variable <code>{variable}</code>, but their types do not match (<code>{portType}</code> != <code>varType</code>)."
+        defaultMessage="Port <code>{boxName}.{ports}.{portName}</code> has attached variable <code>{variable}</code>, but their types do not match (<code>{portType}</code> != <code>{varType}</code>)."
         values={{
           boxName,
           ports,

@@ -92,7 +92,7 @@ const validate = ({ tag }, { exercise }) => {
     errors.tag = (
       <FormattedMessage
         id="app.addExerciseTagForm.validation.invalidCharacters"
-        defaultMessage="The tag name contains invalid characters. Only alphanumeric letters, dash and underscore are allowed."
+        defaultMessage="The tag name contains invalid characters. Only alphanumeric characters, dashes, and underscores are allowed."
       />
     );
     return errors;
@@ -136,7 +136,7 @@ const warn = ({ tag }, { tags }) => {
       warnings.tag = (
         <FormattedMessage
           id="app.addExerciseTagForm.warnings.newTag"
-          defaultMessage="You have specified a new tag, which has not been used in any exercise yet. Make sure that there is not a typo in your tag and there is no other tag with the same meaning but different key word."
+          defaultMessage="You have specified a new tag, which has not been used in any exercise yet. Make sure that there is no typo in your tag and that there is no other tag with the same meaning but a different keyword."
         />
       );
     }

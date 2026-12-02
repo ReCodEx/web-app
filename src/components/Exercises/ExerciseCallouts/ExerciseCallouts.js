@@ -227,7 +227,7 @@ const ExerciseCallouts = ({
         <p>
           <FormattedMessage
             id="app.exercise.noReferenceSolutionsDetailed"
-            defaultMessage="The exercise configuration should be verified on one reference solution at least before it can be assigned."
+            defaultMessage="The exercise configuration should be verified on at least one reference solution before it can be assigned."
           />
         </p>
         {permissionHints && permissionHints.addReferenceSolution && (

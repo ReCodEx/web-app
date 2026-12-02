@@ -91,7 +91,7 @@ class EditEnvironmentSimpleForm extends Component {
                 <div className="small text-body-secondary">
                   <FormattedMessage
                     id="app.editEnvironmentSimpleForm.linkToWiki"
-                    defaultMessage="Select all runtime environments the exercise should support. You may find more information about the environments at our <a>wiki page</a>."
+                    defaultMessage="Select all runtime environments the exercise should support. You may find more information about the environments on our <a>wiki page</a>."
                     values={{
                       a: contents => (
                         <a href={environmentsHelpUrl} target="_blank" rel="noreferrer">

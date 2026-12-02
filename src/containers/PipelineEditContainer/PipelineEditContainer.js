@@ -786,7 +786,7 @@ class PipelineEditContainer extends Component {
               <p>
                 <FormattedMessage
                   id="app.pipelineEditContainer.versionChanged"
-                  defaultMessage="The pipeline structure was updated whilst you were editing it. If you load the new pipeline, it will be pushed as a new state in editor (you can use undo button to revert it)."
+                  defaultMessage="The pipeline structure was updated whilst you were editing it. If you load the new pipeline, it will be pushed as a new state in the editor (you can use the undo button to revert it)."
                 />
               </p>
 
@@ -815,7 +815,7 @@ class PipelineEditContainer extends Component {
                 <p>
                   <FormattedMessage
                     id="app.pipelineEditContainer.structureCoercedWarning"
-                    defaultMessage="The pipeline structure was not upholding the prescribed schema and had to be fixed. Some information may have been lost. The original and the fixed pipeline structure is serialized below."
+                    defaultMessage="The pipeline structure was not upholding the prescribed schema and had to be fixed. Some information may have been lost. The original and the fixed pipeline structures are serialized below."
                   />
                 </p>
               </Callout>

@@ -58,7 +58,7 @@ class EditTestNodeForm extends Component {
         <InsetPanel>
           <FormattedMessage
             id="app.scoreConfigExpression.editTestDialog.description"
-            defaultMessage="The value of the test result node is the actual score assigned by the judge to the selected test. Normally, the judge assigns value 1 to passed tests and 0 to failed tests; however, a custom judge may score any real value from [0,1] range. Please select the corresponding test."
+            defaultMessage="The value of the test result node is the actual score assigned by the judge to the selected test. Normally, the judge assigns value 1 to passed tests and 0 to failed tests; however, a custom judge may score any real value from the [0,1] range. Please select the corresponding test."
           />
         </InsetPanel>
 

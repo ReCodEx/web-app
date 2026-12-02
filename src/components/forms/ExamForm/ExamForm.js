@@ -136,7 +136,7 @@ const ExamForm = ({
                 <Explanation id="endRelativeExplanation">
                   <FormattedMessage
                     id="app.examForm.endRelativeExplanation"
-                    defaultMessage="The end of the exam can be set as explicit date (default), or as a period from the beginning (if this checkbox is set)."
+                    defaultMessage="The end of the exam can be set as an explicit date (default), or as a period from the beginning (if this checkbox is set)."
                   />
                 </Explanation>
               </>
@@ -273,7 +273,7 @@ const validate = ({ beginImmediately, begin, endRelative, end, length }, { examI
       errors.length = (
         <FormattedMessage
           id="app.examForm.errors.length"
-          defaultMessage="The length must be in valid format and not zero."
+          defaultMessage="The length must be in a valid format and not zero."
         />
       );
     } else {
@@ -300,7 +300,10 @@ const validate = ({ beginImmediately, begin, endRelative, end, length }, { examI
   if (beginTs && endTs) {
     if (beginTs >= endTs) {
       errors.end = (
-        <FormattedMessage id="app.examForm.errors.endBeforeBegin" defaultMessage="The end must be after beginning." />
+        <FormattedMessage
+          id="app.examForm.errors.endBeforeBegin"
+          defaultMessage="The end must be after the beginning."
+        />
       );
     }
 
