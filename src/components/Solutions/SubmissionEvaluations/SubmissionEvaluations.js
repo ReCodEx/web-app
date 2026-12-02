@@ -40,7 +40,7 @@ const SubmissionEvaluations = ({
     title={
       <FormattedMessage
         id="app.submissionEvaluation.title"
-        defaultMessage="All Submission Evaluations of The Solution"
+        defaultMessage="All Submission Evaluations of the Solution"
       />
     }
     noPadding={true}

@@ -23,13 +23,13 @@ const FAILURE_TYPES = {
   config_error: (
     <FormattedMessage
       id="app.submissionEvaluation.evaluationFailed.configError"
-      defaultMessage="Exercise configuration could not be compiled in the evaluation execution plan."
+      defaultMessage="Exercise configuration could not be compiled into the evaluation execution plan."
     />
   ),
   soft_config_error: (
     <FormattedMessage
       id="app.submissionEvaluation.evaluationFailed.softConfigError"
-      defaultMessage="The evaluation execution plan could not be compiled due to problems with submission."
+      defaultMessage="The evaluation execution plan could not be compiled due to problems with the submission."
     />
   ),
 };
@@ -38,13 +38,13 @@ const FAILURE_DETAILS = {
   broker_reject: (
     <FormattedMessage
       id="app.submissionEvaluation.evaluationFailed.brokerRejectDetails"
-      defaultMessage="This type of error occurs when the backend cannot accept the evaluation job. The exercise configuration is not valid or the backend workers responsible for this type of submissions are currently offline."
+      defaultMessage="This type of error occurs when the backend cannot accept the evaluation job. The exercise configuration is not valid or the backend workers responsible for this type of submission are currently offline."
     />
   ),
   evaluation_failure: (
     <FormattedMessage
       id="app.submissionEvaluation.evaluationFailed.evaluationFailureDetails"
-      defaultMessage="This type of error could be caused by invalid exercise configuration or by internal error of the backend worker. Complex exercises may also run into this error when names of the submitted or compiled files are clashing."
+      defaultMessage="This type of error could be caused by an invalid exercise configuration or by an internal error of the backend worker. Complex exercises may also run into this error when names of the submitted or compiled files are clashing."
     />
   ),
   config_error: (
@@ -56,7 +56,7 @@ const FAILURE_DETAILS = {
   soft_config_error: (
     <FormattedMessage
       id="app.submissionEvaluation.evaluationFailed.softConfigErrorDetails"
-      defaultMessage="This type of error often occurs if the submission contains inappropriate files. Please consult the assignments specification to verify that you have submitted expected files and these files are properly named."
+      defaultMessage="This type of error often occurs if the submission contains inappropriate files. Please consult the assignment specification to verify that you have submitted the expected files and these files are properly named."
     />
   ),
 };
@@ -118,7 +118,7 @@ const FailureReport = ({ failure }) => (
         <h4>
           <FormattedMessage
             id="app.submissionEvaluation.evaluationFailureResolved"
-            defaultMessage="The failure has been resolved by admin!"
+            defaultMessage="The failure has been resolved by an admin!"
           />
         </h4>
         <p>

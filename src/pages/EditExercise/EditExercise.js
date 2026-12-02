@@ -225,7 +225,7 @@ class EditExercise extends Component {
                         <Col xs={12} sm className="text-body-secondary">
                           <FormattedMessage
                             id="app.editExercise.deleteExerciseWarning"
-                            defaultMessage="Deletion of an exercise will not affect any existing assignments nor their solutions, except they could not be synchronized anymore. However, the deletion will effectively remove the exercise from all groups of residence."
+                            defaultMessage="Deletion of an exercise will not affect any existing assignments nor their solutions, except that they can no longer be synchronized. However, the deletion will effectively remove the exercise from all groups of residence."
                           />
                         </Col>
                       </Row>

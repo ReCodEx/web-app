@@ -101,7 +101,7 @@ class EvaluationProgress extends Component {
               variant={finished ? 'success' : 'secondary'}
               onClick={finishProcessing}
               disabled={!showContinueButton}>
-              <FormattedMessage id="app.evaluationProgress.continue" defaultMessage="See The Results" />
+              <FormattedMessage id="app.evaluationProgress.continue" defaultMessage="See the Results" />
             </Button>
           </p>
         </Modal.Footer>

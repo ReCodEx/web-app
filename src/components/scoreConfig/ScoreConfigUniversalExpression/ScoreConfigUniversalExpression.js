@@ -307,7 +307,7 @@ class ScoreConfigUniversalExpression extends Component {
               <p>
                 <FormattedMessage
                   id="app.scoreConfigExpression.help.p1"
-                  defaultMessage="The expression is represented by an abstract syntax tree (AST). Inner nodes are pure functions, leaves are either numeric literals or references to test results. The test results input values are in [0,1] range and the computed correctness (returned by the root node) should also be in [0,1] range."
+                  defaultMessage="The expression is represented by an abstract syntax tree (AST). Inner nodes are pure functions, leaves are either numeric literals or references to test results. The test results input values are in the [0,1] range and the computed correctness (returned by the root node) should also be in the [0,1] range."
                 />
               </p>
               <p>
@@ -326,13 +326,13 @@ class ScoreConfigUniversalExpression extends Component {
                 <li>
                   <FormattedMessage
                     id="app.scoreConfigExpression.help.li2"
-                    defaultMessage="Mouse click + Ctrl: selects/deselects node allowing for multiple nodes to be selected"
+                    defaultMessage="Mouse click + Ctrl: selects/deselects a node, allowing for multiple nodes to be selected"
                   />
                 </li>
                 <li>
                   <FormattedMessage
                     id="app.scoreConfigExpression.help.li3"
-                    defaultMessage="Double click: opens editing dialog for given node"
+                    defaultMessage="Double click: opens editing dialog for the given node"
                   />
                 </li>
                 <li>
@@ -351,7 +351,7 @@ class ScoreConfigUniversalExpression extends Component {
               <p>
                 <FormattedMessage
                   id="app.scoreConfigExpression.help.p4"
-                  defaultMessage="Invalid nodes are marked by red color. In case of function nodes, it indicates that the node does not have the right amount of children (e.g., when binary function does not have exactly two arguments). In case of leaf nodes, something may be wrong with the node value. There must be no invalid nodes when the form is submitted."
+                  defaultMessage="Invalid nodes are marked in red. In case of function nodes, it indicates that the node does not have the right amount of children (e.g., when a binary function does not have exactly two arguments). In case of leaf nodes, something may be wrong with the node value. There must be no invalid nodes when the form is submitted."
                 />
               </p>
             </Modal.Body>
@@ -376,7 +376,7 @@ class ScoreConfigUniversalExpression extends Component {
               <Modal.Title>
                 <FormattedMessage
                   id="app.scoreConfigExpression.optimize.title"
-                  defaultMessage="Optimize The Expression"
+                  defaultMessage="Optimize the Expression"
                 />
               </Modal.Title>
             </Modal.Header>
@@ -418,7 +418,7 @@ class ScoreConfigUniversalExpression extends Component {
                     <td className="p-3 align-middle text-body-secondary small">
                       <FormattedMessage
                         id="app.scoreConfigExpression.optimize.optimizeInfo"
-                        defaultMessage="Perform basic set of optimizations which simplify the tree but have no effect on the result (removing double negation, removing 0 from sum() and 1 from mul(), etc.)."
+                        defaultMessage="Perform a basic set of optimizations which simplify the tree but have no effect on the result (removing double negation, removing 0 from sum() and 1 from mul(), etc.)."
                       />
                     </td>
                   </tr>
@@ -469,7 +469,7 @@ class ScoreConfigUniversalExpression extends Component {
               <p>
                 <FormattedMessage
                   id="app.scoreConfigExpression.debug.explain"
-                  defaultMessage="The custom expression algorithm is still in experimental phase. If you experience any trouble, please send the log below (along with the problem description, URL, and errors from JavaScript console) to ReCodEx developers."
+                  defaultMessage="The custom expression algorithm is still in the experimental phase. If you experience any trouble, please send the log below (along with the problem description, URL, and errors from the JavaScript console) to the ReCodEx developers."
                 />
               </p>
               <pre className="small">

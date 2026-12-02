@@ -12,7 +12,7 @@ const validateOutputFile = value =>
   !value || value.trim() === '' ? (
     <FormattedMessage
       id="app.editExerciseSimpleConfigForm.validation.outputFile"
-      defaultMessage="Please, fill in the name of the output file."
+      defaultMessage="Please fill in the name of the output file."
     />
   ) : undefined;
 
@@ -20,7 +20,7 @@ const validateExpectedOutput = value =>
   !value || value.trim() === '' ? (
     <FormattedMessage
       id="app.editExerciseSimpleConfigForm.validation.expectedOutput"
-      defaultMessage="Please, fill in the expected output file."
+      defaultMessage="Please fill in the expected output file."
     />
   ) : undefined;
 
@@ -84,7 +84,7 @@ const EditExerciseSimpleConfigTestOutput = ({
           question={
             <FormattedMessage
               id="app.editExerciseConfigForm.smartFillOutput.yesNoQuestion"
-              defaultMessage="Do you really wish to overwrite output configuration of all subsequent tests using the first test as a template? Files will be paired to individual test configurations by a heuristics based on matching name substrings."
+              defaultMessage="Do you really wish to overwrite output configuration of all subsequent tests using the first test as a template? Files will be paired to individual test configurations by a heuristic based on matching name substrings."
             />
           }>
           <Button variant={'primary'} size="xs" disabled={Boolean(testErrors)}>

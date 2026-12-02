@@ -16,7 +16,7 @@ const AssignmentSyncIcon = ({ id, syncInfo, ...props }) => {
           <Popover.Header>
             <FormattedMessage
               id="app.assignment.syncRequiredTitle"
-              defaultMessage="The exercise data are newer than assignment data"
+              defaultMessage="The exercise data are newer than the assignment data"
             />
           </Popover.Header>
           <Popover.Body>

@@ -71,7 +71,7 @@ const EditTestsTest = ({ fields, calculator, testValues, usedTests, addNewTest, 
                 <Callout variant="warning">
                   <FormattedMessage
                     id="app.editTestsTest.noTests"
-                    defaultMessage="There are no tests yet. It is highly recommended to set up the tests first since most of the remaining configurations depends on them."
+                    defaultMessage="There are no tests yet. It is highly recommended to set up the tests first since most of the remaining configurations depend on them."
                   />
                 </Callout>
               </td>

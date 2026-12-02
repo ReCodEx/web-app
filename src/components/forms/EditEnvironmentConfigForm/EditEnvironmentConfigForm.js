@@ -94,7 +94,7 @@ class EditEnvironmentConfigForm extends Component {
           <InfoIcon gapRight={2} />
           <FormattedMessage
             id="app.editEnvironmentConfig.selectedRuntimeInfo"
-            defaultMessage="In the advanced configuration, selected runtime environment is used only to ensure that the backend worker has necessary compilers, tools, or libraries required by the environment. Everything else (source files patterns, pipelines) is configured separately."
+            defaultMessage="In the advanced configuration, the selected runtime environment is used only to ensure that the backend worker has the necessary compilers, tools, or libraries required by the environment. Everything else (source file patterns, pipelines) is configured separately."
           />
         </p>
         <Field
@@ -276,7 +276,7 @@ const warn = ({ variables }, { possibleVariables = null }) => {
     warnings._warning = (
       <FormattedMessage
         id="app.editEnvironmentConfig.warnings.noPipelinesVariables"
-        defaultMessage="There are no pipelines set. Name of the variables may not be verified."
+        defaultMessage="There are no pipelines set. Names of the variables cannot be verified."
       />
     );
   }

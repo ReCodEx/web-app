@@ -252,7 +252,7 @@ class EditAssignment extends Component {
                     <Col xs={12} sm className="text-body-secondary">
                       <FormattedMessage
                         id="app.editAssignment.deleteAssignmentWarning"
-                        defaultMessage="Deleting an assignment will remove all the students submissions and you will have to contact the administrator of ReCodEx if you wanted to restore the assignment in the future."
+                        defaultMessage="Deleting an assignment will remove all the students' submissions and you will have to contact the administrator of ReCodEx if you want to restore the assignment in the future."
                       />
                     </Col>
                   </Row>

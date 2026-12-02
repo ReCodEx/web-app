@@ -120,7 +120,7 @@ const ReviewCommentSnippetDialog = ({
     <Callout variant="info">
       <FormattedMessage
         id="app.reviewCommentSnippetDialog.help"
-        defaultMessage="The snippets above can be inserted into the comments. When editing, <code>Ctrl+[num]</code> inserts snippet from slot #num (where num is 0-9). <code>Ctrl+Alt+[num]</code> replaces the snippet #num with the currently selected text of the comment (or with the whole comment, if no part is selected)."
+        defaultMessage="The snippets above can be inserted into the comments. When editing, <code>Ctrl+[num]</code> inserts the snippet from slot #num (where num is 0-9). <code>Ctrl+Alt+[num]</code> replaces the snippet #num with the currently selected text of the comment (or with the whole comment, if no part is selected)."
         values={{
           code: contents => (
             <code>

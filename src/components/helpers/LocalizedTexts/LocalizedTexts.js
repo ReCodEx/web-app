@@ -76,7 +76,7 @@ const LocalizedTexts = ({ locales = [], noLocalesMessage = null, localizedTextsL
                       <Callout variant="warning" className="m-3">
                         <FormattedMessage
                           id="app.localizedTexts.noText"
-                          defaultMessage="There is no text nor link for given localization. The exercise is not fully specified yet."
+                          defaultMessage="There is no text nor link for the given localization. The exercise is not fully specified yet."
                         />
                       </Callout>
                     )}

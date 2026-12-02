@@ -33,7 +33,7 @@ const EvaluationDetail = ({
             <Explanation id="evaluatedAt">
               <FormattedMessage
                 id="app.evaluationDetail.explanations.evaluatedAt"
-                defaultMessage="Time when the evaluation has concluded. It may differ from the time of submission if the evaluation took long of if the solution was re-evaluated."
+                defaultMessage="Time when the evaluation has concluded. It may differ from the time of submission if the evaluation took long or if the solution was re-evaluated."
               />
             </Explanation>
           </th>
@@ -69,7 +69,7 @@ const EvaluationDetail = ({
             <Explanation id="correctness">
               <FormattedMessage
                 id="app.evaluationDetail.explanations.correctness"
-                defaultMessage="Overall correctness of the solution. There are multiple options how the correctness of solution is computed from the test results. Use the explanation link to see how the correctness was computed."
+                defaultMessage="Overall correctness of the solution. There are multiple options for how the correctness of a solution is computed from the test results. Use the explanation link to see how the correctness was computed."
               />
             </Explanation>
           </th>
@@ -128,7 +128,7 @@ const EvaluationDetail = ({
               <Explanation id="isDebug">
                 <FormattedMessage
                   id="app.evaluationDetail.explanations.isDebug"
-                  defaultMessage="In debugging mode, the detailed evaluation logs retain also the outputs of the executed solution which may be quite large."
+                  defaultMessage="In debugging mode, the detailed evaluation logs also retain the outputs of the executed solution which may be quite large."
                 />
               </Explanation>
             </th>

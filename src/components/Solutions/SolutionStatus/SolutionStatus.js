@@ -174,7 +174,7 @@ class SolutionStatus extends Component {
                     <Explanation id="reevaluatedBy">
                       <FormattedMessage
                         id="app.solution.explanations.reevaluatedBy"
-                        defaultMessage="If present, the solution was re-evaluated so its evaluation results may be different than you remember. Re-evaluation is typically used in case of failures or if the parameters of the exercise needs to be changed (e.g., to fix problems). The field holds the name of person responsible for initiating the re-evaluation."
+                        defaultMessage="If present, the solution was re-evaluated so its evaluation results may be different than you remember. Re-evaluation is typically used in case of failures or if the parameters of the exercise need to be changed (e.g., to fix problems). The field holds the name of the person responsible for initiating the re-evaluation."
                       />
                     </Explanation>
                   </th>
@@ -200,7 +200,7 @@ class SolutionStatus extends Component {
                         <Explanation id="note">
                           <FormattedMessage
                             id="app.solution.explanations.note"
-                            defaultMessage="Short note left by the author of the solution that can be used to distinguish between solutions of one assignment. The note is also visible by teachers, so it can be used to pass brief information to them (however, comments are more suitable for elaborate conversations)."
+                            defaultMessage="Short note left by the author of the solution that can be used to distinguish between solutions of one assignment. The note is also visible to teachers, so it can be used to pass brief information to them (however, comments are more suitable for elaborate conversations)."
                           />
                         </Explanation>
                       </>
@@ -300,7 +300,7 @@ class SolutionStatus extends Component {
                     <Explanation id="environment">
                       <FormattedMessage
                         id="app.solution.explanations.environment"
-                        defaultMessage="The name of runtime environment (i.e., programming language, compilation settings, runtime setup, etc.) selected for the solution."
+                        defaultMessage="The name of the runtime environment (i.e., programming language, compilation settings, runtime setup, etc.) selected for the solution."
                       />
                     </Explanation>
                   </th>
@@ -335,7 +335,7 @@ class SolutionStatus extends Component {
                       {visibility <= 0 && (
                         <FormattedMessage
                           id="app.referenceSolutionDetail.visibility.privateExplanation"
-                          defaultMessage="Private solutions are visible only to their author. Experimental and temporary submissions should be kept private so other supervisors are not overwhelmed with abundance of irrelevant source codes."
+                          defaultMessage="Private solutions are visible only to their author. Experimental and temporary submissions should be kept private so other supervisors are not overwhelmed with an abundance of irrelevant source codes."
                         />
                       )}
                       {visibility === 1 && (
@@ -347,7 +347,7 @@ class SolutionStatus extends Component {
                       {visibility > 1 && (
                         <FormattedMessage
                           id="app.referenceSolutionDetail.visibility.promotedExplanation"
-                          defaultMessage="Promoted solutions are public solutions explicitly recommended by the author of the exercise as the ones that are worth checking out by supervisors who consider to assign the exercise."
+                          defaultMessage="Promoted solutions are public solutions explicitly recommended by the author of the exercise as the ones that are worth checking out by supervisors who consider assigning the exercise."
                         />
                       )}
                     </Explanation>
@@ -366,7 +366,7 @@ class SolutionStatus extends Component {
                       <Explanation id="scoredPoints">
                         <FormattedMessage
                           id="app.solution.explanations.scoredPoints"
-                          defaultMessage="Points awarded to this solution and current points limit that was valid at the time the solution was uploaded. Click the explanation link for more details about the scoring process."
+                          defaultMessage="Points awarded to this solution and the current points limit that was valid at the time the solution was uploaded. Click the explanation link for more details about the scoring process."
                         />
                       </Explanation>
                     </th>
@@ -453,7 +453,7 @@ class SolutionStatus extends Component {
                       <Explanation id="reviews">
                         <FormattedMessage
                           id="app.solution.explanations.reviews"
-                          defaultMessage="Indicates last change in the review state. The review is started before the teacher can make any comments. When the review is closed, all comments become visible to the author. Review comments are visible at the submitted files page."
+                          defaultMessage="Indicates the last change in the review state. The review is started before the teacher can make any comments. When the review is closed, all comments become visible to the author. Review comments are visible on the submitted files page."
                         />
                       </Explanation>
                     </th>
@@ -595,7 +595,7 @@ class SolutionStatus extends Component {
                           <SuccessIcon className="text-success" gapRight={3} fixedWidth />
                           <FormattedMessage
                             id="app.solution.pointsExplainDialog.correctnessAboveThreshold"
-                            defaultMessage="The solution correctness is above threshold."
+                            defaultMessage="The solution correctness is above the threshold."
                           />
                         </p>
                       )}
@@ -631,7 +631,7 @@ class SolutionStatus extends Component {
                       <FailureIcon gapRight={3} fixedWidth />
                       <FormattedMessage
                         id="app.solution.pointsExplainDialog.correctnessBelowThreshold"
-                        defaultMessage="The solution correctness is below threshold. No points are granted."
+                        defaultMessage="The solution correctness is below the threshold. No points are granted."
                       />
                     </p>
                   )}
@@ -727,7 +727,7 @@ class SolutionStatus extends Component {
               <Modal.Title>
                 <FormattedMessage
                   id="app.solution.otherSolutionsTitle"
-                  defaultMessage="All Solutions of The Assignment"
+                  defaultMessage="All Solutions of the Assignment"
                 />
               </Modal.Title>
             </Modal.Header>

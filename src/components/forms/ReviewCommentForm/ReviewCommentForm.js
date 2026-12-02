@@ -168,7 +168,7 @@ class ReviewCommentForm extends Component {
                   <InfoIcon gapRight />
                   <FormattedMessage
                     id="app.reviewCommentForm.snippetsInfo"
-                    defaultMessage="<code>Ctrl+Alt+[num]</code> record snippets marked #0..#9, <code>Ctrl+[num]</code> inserts previously recorded snippet"
+                    defaultMessage="<code>Ctrl+Alt+[num]</code> records snippets marked #0..#9, <code>Ctrl+[num]</code> inserts a previously recorded snippet"
                     values={{
                       code: s => (
                         <code>

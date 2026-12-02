@@ -30,7 +30,7 @@ const BrokerButtons = ({
           pending ? null : (
             <FormattedMessage
               id="app.broker.confirmFreeze"
-              defaultMessage="Are you sure you want to freeze broker? Broker will not longer accept evaluation requests!"
+              defaultMessage="Are you sure you want to freeze the broker? The broker will no longer accept evaluation requests!"
             />
           )
         }>
@@ -53,7 +53,7 @@ const BrokerButtons = ({
           pending ? null : (
             <FormattedMessage
               id="app.broker.confirmUnfreeze"
-              defaultMessage="Are you sure you want to unfreeze broker?"
+              defaultMessage="Are you sure you want to unfreeze the broker?"
             />
           )
         }>

@@ -16,7 +16,7 @@ const MaybeVisibleAssignmentIcon = ({ id, isPublic, visibleFrom = null }) => {
           isVisible ? (
             <FormattedMessage id="app.maybeVisibleIcon.isVisible" defaultMessage="Is visible to students" />
           ) : (
-            <FormattedMessage id="app.maybeVisibleIcon.isHidden" defaultMessage="Is hidden from student" />
+            <FormattedMessage id="app.maybeVisibleIcon.isHidden" defaultMessage="Is hidden from students" />
           )
         }
       />

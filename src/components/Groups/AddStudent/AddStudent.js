@@ -83,7 +83,7 @@ const AddStudent = ({ groups, groupsAccessor, groupId, instanceId, canSearch = f
         <div className="text-center text-body-secondary small">
           <FormattedMessage
             id="app.addStudent.cannotSearch"
-            defaultMessage="You do not have permissions to search students, so you cannot add them explicitly."
+            defaultMessage="You do not have permission to search for students, so you cannot add them explicitly."
           />
         </div>
       )}
@@ -132,7 +132,7 @@ const AddStudent = ({ groups, groupsAccessor, groupId, instanceId, canSearch = f
               <InsetPanel>
                 <FormattedMessage
                   id="app.addStudent.inviteDialog.explain"
-                  defaultMessage="An invitation will be sent to the user at given email address. The user will receive a link for registration as a local user. User profile details (name and email) must be filled in correctly, since the user will not be able to modify them. Optionally, you may select a list of groups to which the user will be assigned immediately after registration."
+                  defaultMessage="An invitation will be sent to the user at the given email address. The user will receive a link for registration as a local user. User profile details (name and email) must be filled in correctly, since the user will not be able to modify them. Optionally, you may select a list of groups to which the user will be assigned immediately after registration."
                 />
               </InsetPanel>
 

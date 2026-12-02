@@ -138,7 +138,7 @@ const GenerateTokenForm = ({
       <InsetPanel>
         <FormattedMessage
           id="app.generateTokenForm.info"
-          defaultMessage="This form should help advanced users to access API directly. It may be used to generate security tokens which are used for authentication and authorization of API operations. The scopes may restrict the set of operations authorized by the token beyond the limitations of the user role."
+          defaultMessage="This form should help advanced users to access the API directly. It may be used to generate security tokens which are used for authentication and authorization of API operations. The scopes may restrict the set of operations authorized by the token beyond the limitations of the user role."
         />
       </InsetPanel>
 
@@ -229,7 +229,7 @@ const validate = ({ scope, expiration }) => {
     errors._error = (
       <FormattedMessage
         id="app.generateTokenForm.validate.expirationTooLong"
-        defaultMessage="The <i>Master</i> scope has restricted maximal expiration time to one week at the moment."
+        defaultMessage="The <i>Master</i> scope currently has the maximal expiration time restricted to one week."
         values={{
           i: contents => (
             <i>

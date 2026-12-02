@@ -200,7 +200,7 @@ class EditExerciseSimpleConfigTest extends Component {
               question={
                 <FormattedMessage
                   id="app.editExerciseConfigForm.smartFillAll.yesNoQuestion"
-                  defaultMessage="Do you really wish to overwrite configuration of all subsequent tests using the first test as a template? Files will be paired to individual test configurations by a heuristics based on matching name substrings."
+                  defaultMessage="Do you really wish to overwrite configuration of all subsequent tests using the first test as a template? Files will be paired to individual test configurations by a heuristic based on matching name substrings."
                 />
               }>
               <Button variant="primary" disabled={Boolean(testErrors)}>

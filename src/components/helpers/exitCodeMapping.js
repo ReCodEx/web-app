@@ -120,7 +120,7 @@ const TRANSLATIONS = {
     109: <FormattedMessage id="app.exitCodes.csharp.109" defaultMessage="Division by zero error" />,
     200: <FormattedMessage id="app.exitCodes.csharp.200" defaultMessage="Internal error" />,
     201: <FormattedMessage id="app.exitCodes.csharp.201" defaultMessage="No main method" />,
-    202: <FormattedMessage id="app.exitCodes.csharp.202" defaultMessage="More main methods" />,
+    202: <FormattedMessage id="app.exitCodes.csharp.202" defaultMessage="Multiple main methods" />,
   },
 };
 

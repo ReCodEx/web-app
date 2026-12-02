@@ -161,7 +161,7 @@ class TestResultsTable extends Component {
                   tooltip={
                     <FormattedMessage
                       id="app.submissions.testResultsTable.exitCode"
-                      defaultMessage="Exit code (possibly translated into error message if translation is available)"
+                      defaultMessage="Exit code (possibly translated into an error message if translation is available)"
                     />
                   }
                 />

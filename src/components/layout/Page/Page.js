@@ -53,13 +53,13 @@ class Page extends Component {
               <p>
                 <FormattedMessage
                   id="app.page.failedPage.explain"
-                  defaultMessage="This problem might have been caused by network failure or by internal error at server side. It is also possible that some of the resources required for displaying this page have been deleted."
+                  defaultMessage="This problem might have been caused by a network failure or by an internal error on the server side. It is also possible that some of the resources required for displaying this page have been deleted."
                 />
               </p>
               <p>
                 <FormattedMessage
                   id="app.page.failedPage.sorry"
-                  defaultMessage="We are sorry for the inconvenience, please try again later. If the problem prevails, verify that the requested resource still exists."
+                  defaultMessage="We are sorry for the inconvenience, please try again later. If the problem persists, verify that the requested resource still exists."
                 />
               </p>
             </>

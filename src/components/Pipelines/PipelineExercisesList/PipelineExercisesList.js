@@ -161,7 +161,7 @@ const PipelineExercisesList = ({
                   }}>
                   <FormattedMessage
                     id="app.pipelineExercisesList.collapse"
-                    defaultMessage="Collapse the list and show only short preview."
+                    defaultMessage="Collapse the list and show only a short preview."
                   />
                 </a>
               ) : (

@@ -18,7 +18,7 @@ const AssignmentSync = ({ syncInfo, exerciseSync }) => {
           <h4>
             <FormattedMessage
               id="app.assignment.syncRequiredTitle"
-              defaultMessage="The exercise data are newer than assignment data"
+              defaultMessage="The exercise data are newer than the assignment data"
             />
           </h4>
           <p>

@@ -84,7 +84,7 @@ const LoginForm = ({
             <Explanation id="loginForm.shortSession">
               <FormattedMessage
                 id="app.loginForm.short.explanation"
-                defaultMessage="Use short session on public computers to reduce the risk of unauthorized access to your account (if you forget to log out)."
+                defaultMessage="Use a short session on public computers to reduce the risk of unauthorized access to your account (if you forget to log out)."
               />
             </Explanation>
           </>

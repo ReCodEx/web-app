@@ -11,7 +11,7 @@ export default defineMessages({
   m5: { id: 'app.randomMessages.m5', defaultMessage: 'Sus-pend all processes until further notice' },
   m6: {
     id: 'app.randomMessages.m6',
-    defaultMessage: 'Start evaluation of student solution (or pretending to do so)',
+    defaultMessage: 'Start evaluation of student solution (or pretend to do so)',
   },
   m7: { id: 'app.randomMessages.m7', defaultMessage: 'Go for launch' },
   m8: {
@@ -26,7 +26,7 @@ export default defineMessages({
   m11: { id: 'app.randomMessages.m11', defaultMessage: 'Fermentation in progress' },
   m12: {
     id: 'app.randomMessages.m12',
-    defaultMessage: 'Recording students screams',
+    defaultMessage: "Recording students' screams",
   },
   m13: { id: 'app.randomMessages.m13', defaultMessage: 'Take a bear for a walk' },
   m14: {
@@ -59,7 +59,7 @@ export default defineMessages({
   },
   m21: {
     id: 'app.randomMessages.m21',
-    defaultMessage: 'A bug in ReCodex has been found, trying to fix it automatically with GPT',
+    defaultMessage: 'A bug in ReCodEx has been found, trying to fix it automatically with GPT',
   },
   m22: {
     id: 'app.randomMessages.m22',
@@ -95,7 +95,7 @@ export default defineMessages({
   },
   m30: {
     id: 'app.randomMessages.m30',
-    defaultMessage: 'Suspending evaluation until sufficient funding will be raised',
+    defaultMessage: 'Suspending evaluation until sufficient funding is raised',
   },
   m31: {
     id: 'app.randomMessages.m31',
@@ -130,11 +130,11 @@ export default defineMessages({
 export const extraMessages = defineMessages({
   last: {
     id: 'app.randomMessages.last',
-    defaultMessage: 'Generating random evaluation results of submitted solution',
+    defaultMessage: 'Generating random evaluation results of the submitted solution',
   },
   error: {
     id: 'app.randomMessages.error',
     defaultMessage:
-      'Unexpected error during communication with server occurred. We cannot show you actual progress of the evaluation, but do not worry. The results will be available as well after evaluation finishes.',
+      'An unexpected error occurred during communication with the server. We cannot show you the actual progress of the evaluation, but do not worry. The results will be available as well after the evaluation finishes.',
   },
 });

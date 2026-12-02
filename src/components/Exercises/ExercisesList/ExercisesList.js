@@ -49,7 +49,7 @@ const ExercisesList = ({
                 <td className="text-center text-body-secondary" colSpan={showGroups ? 8 : 7}>
                   <FormattedMessage
                     id="app.exercisesList.empty"
-                    defaultMessage="No exercises match selected filters."
+                    defaultMessage="No exercises match the selected filters."
                   />
                 </td>
               </tr>

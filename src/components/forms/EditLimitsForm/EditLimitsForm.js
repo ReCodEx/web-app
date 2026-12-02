@@ -92,7 +92,7 @@ const EditLimitsForm = ({
                 <InfoIcon gapRight={2} />
                 <FormattedMessage
                   id="app.editLimitsForm.preciseTimeTooltip"
-                  defaultMessage="If precise time measurement is selected, ReCodEx will measure the consumed CPU time of tested solutions. Otherwise, the wall time will be measured. CPU is better in cases when serial time complexity of the solution is tested and tight time limits are set. Wall time is better in general cases as it better reflects the actual time consumed by the solution (including I/O), but it is more susceptible to errors of measurement."
+                  defaultMessage="If precise time measurement is selected, ReCodEx will measure the consumed CPU time of tested solutions. Otherwise, the wall time will be measured. CPU time is better in cases when the serial time complexity of the solution is tested and tight time limits are set. Wall time is better in general cases as it better reflects the actual time consumed by the solution (including I/O), but it is more susceptible to measurement errors."
                 />
               </p>
             </div>
@@ -196,7 +196,7 @@ const validate = ({ limits }, { constraints, environments }) => {
     errors._error = (
       <FormattedMessage
         id="app.editLimitsForm.validation.totalTime"
-        defaultMessage="The time limits for some environments ({environments}) are violating the total allowed time per exercise constraint. Please, make sure that the total sum of the time limits is within the constraints of the selected hardware group."
+        defaultMessage="The time limits for some environments ({environments}) are violating the total allowed time per exercise constraint. Please make sure that the total sum of the time limits is within the constraints of the selected hardware group."
         values={{
           environments: brokenEnvironments
             .map(env => environments.find(({ id }) => encodeId(id) === env))

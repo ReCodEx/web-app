@@ -162,7 +162,7 @@ class Dashboard extends Component {
                               <p>
                                 <FormattedMessage
                                   id="app.dashboard.studentNoGroups"
-                                  defaultMessage="You are not a member of any group yet. Please, follow the guidelines provided by your educational institution about how to join a group."
+                                  defaultMessage="You are not a member of any group yet. Please follow the guidelines provided by your educational institution about how to join a group."
                                 />
                               </p>
                             </Callout>

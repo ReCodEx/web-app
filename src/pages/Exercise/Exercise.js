@@ -145,7 +145,7 @@ class Exercise extends Component {
                       <p>
                         <FormattedMessage
                           id="app.exercise.exerciseReadyToAssign"
-                          defaultMessage="The exercise is ready to be assigned. You may do this directly on the assignments page of selected group, or assign it simultaneously to multiple groups using form on Assignments page."
+                          defaultMessage="The exercise is ready to be assigned. You may do this directly on the assignments page of the selected group, or assign it simultaneously to multiple groups using the form on the Assignments page."
                         />
                         <Link to={EXERCISE_ASSIGNMENTS_URI_FACTORY(exercise.id)}>
                           <LinkIcon gapLeft={2} className="text-body-secondary" />

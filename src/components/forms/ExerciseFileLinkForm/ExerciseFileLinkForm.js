@@ -169,7 +169,7 @@ const ExerciseFileLinkForm = ({
         <Callout variant="danger">
           <FormattedMessage
             id="app.exerciseFileLinkForm.failed"
-            defaultMessage="The exercise file link could not have been saved. Please try again later."
+            defaultMessage="The exercise file link could not be saved. Please try again later."
           />
         </Callout>
       )}
@@ -231,7 +231,10 @@ const validate = ({ key, exerciseFileId, saveName }, { createNew, links, initial
   const errors = {};
   if (!createNew && !key) {
     errors.key = (
-      <FormattedMessage id="app.exerciseFileLinkForm.validation.key.required" defaultMessage="Please fill the key." />
+      <FormattedMessage
+        id="app.exerciseFileLinkForm.validation.key.required"
+        defaultMessage="Please fill in the key."
+      />
     );
   }
   if (key && !/^[-A-Za-z0-9_]+$/.test(key)) {
@@ -278,7 +281,10 @@ const warn = ({ key, exerciseFileId, saveName }, { createNew }) => {
   if (createNew) {
     if (!key) {
       warnings.key = (
-        <FormattedMessage id="app.exerciseFileLinkForm.validation.key.required" defaultMessage="Please fill the key." />
+        <FormattedMessage
+          id="app.exerciseFileLinkForm.validation.key.required"
+          defaultMessage="Please fill in the key."
+        />
       );
       warnings._warning = true;
     }

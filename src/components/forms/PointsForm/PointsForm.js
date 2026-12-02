@@ -55,14 +55,14 @@ const PointsForm = ({
         <Col sm={12}>
           <p>
             <strong className="me-2">
-              <FormattedMessage id="app.pointsForm.scoredPoints" defaultMessage="Scored points from last evaluation" />:
+              <FormattedMessage id="app.pointsForm.scoredPoints" defaultMessage="Scored points from the last evaluation" />:
             </strong>
             {scoredPoints !== null ? scoredPoints : '-'} / {maxPoints}
             {maxPointsEver !== maxPoints && (
               <small className="ms-3 text-body-secondary">
                 <FormattedMessage
                   id="app.pointsForm.maxPointsEver"
-                  defaultMessage="(max. points limit regardless deadlines is {maxPointsEver})"
+                  defaultMessage="(max. points limit regardless of deadlines is {maxPointsEver})"
                   values={{ maxPointsEver }}
                 />
               </small>
@@ -118,7 +118,7 @@ const warn = ({ overriddenPoints }, { maxPointsEver }) => {
       warnings.overriddenPoints = (
         <FormattedMessage
           id="app.pointsForm.validation.overrideOutOfRange"
-          defaultMessage="Points override is out of regular range. Regular score for this assignment is between 0 and {maxPointsEver}."
+          defaultMessage="Points override is out of the regular range. The regular score for this assignment is between 0 and {maxPointsEver}."
           values={{ maxPointsEver }}
         />
       );

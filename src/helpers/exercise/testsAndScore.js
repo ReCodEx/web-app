@@ -28,7 +28,7 @@ export const SCORE_CALCULATOR_DESCRIPTIONS = {
   [WEIGHTED_ID]: (
     <FormattedMessage
       id="app.scoreCalculators.weighted.description"
-      defaultMessage="The overall correctness is computed as weighted average of the individual test results."
+      defaultMessage="The overall correctness is computed as a weighted average of the individual test results."
     />
   ),
   [UNIVERSAL_ID]: (

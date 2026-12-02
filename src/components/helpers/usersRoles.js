@@ -46,31 +46,31 @@ export const roleDescriptions = {
   [STUDENT_ROLE]: (
     <FormattedMessage
       id="app.roles.description.student"
-      defaultMessage="Student is the least privileged user who can see only groups he/she is member of and solve assignments inside these groups."
+      defaultMessage="A student is the least privileged user who can see only groups he/she is a member of and solve assignments inside these groups."
     />
   ),
   [SUPERVISOR_STUDENT_ROLE]: (
     <FormattedMessage
       id="app.roles.description.supervisorStudent"
-      defaultMessage="A hybrid role, which combines supervisor and student. This role is almost as privileged as regular supervisor, but the user is also expected to be a student. The role typically covers students nearing the completion of their study programme or graduate students who help T.A. first-year courses whilst attending advanced courses."
+      defaultMessage="A hybrid role, which combines supervisor and student. This role is almost as privileged as a regular supervisor, but the user is also expected to be a student. The role typically covers students nearing the completion of their study programme or graduate students who help T.A. first-year courses whilst attending advanced courses."
     />
   ),
   [SUPERVISOR_ROLE]: (
     <FormattedMessage
       id="app.roles.description.supervisor"
-      defaultMessage="Supervisor of a group is basically a teacher who manages own groups and assigns exercises to students in these groups. Supervisor is also capable of creating new exercises."
+      defaultMessage="A supervisor of a group is basically a teacher who manages their own groups and assigns exercises to students in these groups. A supervisor is also capable of creating new exercises."
     />
   ),
   [EMPOWERED_SUPERVISOR_ROLE]: (
     <FormattedMessage
       id="app.roles.description.empoweredSupervisor"
-      defaultMessage="A more privileged version of supervisor who is also capable of creating custom pipelines and configure exercises using these pipelines."
+      defaultMessage="A more privileged version of a supervisor who is also capable of creating custom pipelines and configuring exercises using these pipelines."
     />
   ),
   [SUPERADMIN_ROLE]: (
     <FormattedMessage
       id="app.roles.description.superadmin"
-      defaultMessage="Omnipotent and omniscient user who can do anything in the instances to which he/she belongs to. Similar to root in linux or Q in Startrek."
+      defaultMessage="Omnipotent and omniscient user who can do anything in the instances to which he/she belongs. Similar to root in Linux or Q in Star Trek."
     />
   ),
 };

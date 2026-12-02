@@ -19,7 +19,7 @@ const SolutionReviewRequestButton = ({ id, onClck, reviewRequest = false, pendin
         <>
           <FormattedMessage
             id="app.solutionReviewRequest.confirmRequest"
-            defaultMessage="A review request will be indicated at this solution and notification will be sent to group supervisors. Review requests for any other solution of the same assignment will be canceled at the same time. Do you wish to proceed?"
+            defaultMessage="A review request will be indicated on this solution and a notification will be sent to group supervisors. Review requests for any other solution of the same assignment will be canceled at the same time. Do you wish to proceed?"
           />
           {onBehalf && (
             <>

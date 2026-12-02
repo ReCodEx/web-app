@@ -200,7 +200,7 @@ const validate = ({ name, description }) => {
     errors.name = (
       <FormattedMessage
         id="app.editPipelineForm.validation.emptyName"
-        defaultMessage="Please fill the name of the pipeline."
+        defaultMessage="Please fill in the name of the pipeline."
       />
     );
   }
@@ -209,7 +209,7 @@ const validate = ({ name, description }) => {
     errors.description = (
       <FormattedMessage
         id="app.editPipelineForm.validation.description"
-        defaultMessage="Please fill the description of the pipeline."
+        defaultMessage="Please fill in the description of the pipeline."
       />
     );
   }

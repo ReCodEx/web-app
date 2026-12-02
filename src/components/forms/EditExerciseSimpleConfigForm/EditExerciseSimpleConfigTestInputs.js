@@ -64,7 +64,7 @@ const EditExerciseSimpleConfigTestInputs = ({
           question={
             <FormattedMessage
               id="app.editExerciseConfigForm.smartFillInput.yesNoQuestion"
-              defaultMessage="Do you really wish to overwrite input configuration of all subsequent tests using the first test as a template? Files will be paired to individual test configurations by a heuristics based on matching name substrings."
+              defaultMessage="Do you really wish to overwrite input configuration of all subsequent tests using the first test as a template? Files will be paired to individual test configurations by a heuristic based on matching name substrings."
             />
           }>
           <Button variant={'primary'} size="xs" disabled={Boolean(testErrors)}>

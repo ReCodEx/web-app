@@ -216,7 +216,7 @@ class EditExerciseSimpleConfigForm extends Component {
           <Callout variant="info">
             <FormattedMessage
               id="app.editExerciseSimpleConfigForm.isDataOnly"
-              defaultMessage="The exercise is configured as data-only. It means there is no compilation, the student submits only data, and the data are verified using custom judge. The time and memory limits are applied on the judge itself."
+              defaultMessage="The exercise is configured as data-only. It means there is no compilation, the student submits only data, and the data are verified using a custom judge. The time and memory limits are applied on the judge itself."
             />
           </Callout>
         )}
@@ -225,7 +225,7 @@ class EditExerciseSimpleConfigForm extends Component {
           <Callout variant="info">
             <FormattedMessage
               id="app.editExerciseSimpleConfigForm.isPrologOnly"
-              defaultMessage="The exercise is configured for Prolog. Prolog uses specialized setup as the solutions are resolved by a wrapper script. Input file comprise Prolog queries in text format, each on a single line. The output holds the serialized answers, each answer on a corresponding line to the input query. The answer comprise of all possible satisfactions of the query, sorted in ascending lexicographical order to avoid ambiguity."
+              defaultMessage="The exercise is configured for Prolog. Prolog uses a specialized setup as the solutions are resolved by a wrapper script. Input files comprise Prolog queries in text format, each on a single line. The output holds the serialized answers, each answer on the line corresponding to the input query. Each answer comprises all possible satisfactions of the query, sorted in ascending lexicographical order to avoid ambiguity."
             />
           </Callout>
         )}
@@ -234,7 +234,7 @@ class EditExerciseSimpleConfigForm extends Component {
           <Callout variant="info">
             <FormattedMessage
               id="app.editExerciseSimpleConfigForm.isHaskellOnly"
-              defaultMessage="The exercise is configured for Haskell. Haskell tests require a name of the entry-point function which is invoked as the main function (without arguments). The result of the function call is serialized to stdout and default ReCodEx judge compares it with the expected output. For testing purposes, you may provide your own testing functions in extra files. Remember, that extra files have to employ modules for code separation (whilst the submitted solution should be in the Main module)."
+              defaultMessage="The exercise is configured for Haskell. Haskell tests require a name of the entry-point function which is invoked as the main function (without arguments). The result of the function call is serialized to stdout and the default ReCodEx judge compares it with the expected output. For testing purposes, you may provide your own testing functions in extra files. Remember that extra files have to employ modules for code separation (whilst the submitted solution should be in the Main module)."
             />
           </Callout>
         )}
@@ -416,7 +416,7 @@ const validate = (formData, { exercise, exerciseFiles }) => {
           ['config', testKey, 'stdin-file'],
           <FormattedMessage
             id="app.editExerciseConfigForm.validation.stdinFileEmpty"
-            defaultMessage="Please, fill in the std. input file."
+            defaultMessage="Please fill in the std. input file."
           />
         );
       }

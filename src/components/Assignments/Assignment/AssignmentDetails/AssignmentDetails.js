@@ -94,7 +94,7 @@ const AssignmentDetails = ({
                   <Explanation id="assigned-at">
                     <FormattedMessage
                       id="app.assignment.assignedAtExplanation"
-                      defaultMessage="The time of assignment creation. Note that the assignment may have been made visible to students at different time."
+                      defaultMessage="The time of assignment creation. Note that the assignment may have been made visible to students at a different time."
                     />
                   </Explanation>
                 </th>
@@ -176,7 +176,7 @@ const AssignmentDetails = ({
                     <Explanation id="maxPointsTwoLimits">
                       <FormattedMessage
                         id="app.assignment.maxPointsTwoLimitsExplanation"
-                        defaultMessage="The actual limit is determined by the time of submission (i.e., whether it was before the first deadline or between the deadlines). The points limit applies to completely correct solutions, solutions with lower correctness are granted relative portion of these points."
+                        defaultMessage="The actual limit is determined by the time of submission (i.e., whether it was before the first deadline or between the deadlines). The points limit applies to completely correct solutions, solutions with lower correctness are granted a relative portion of these points."
                       />
                     </Explanation>
                   </>
@@ -186,7 +186,7 @@ const AssignmentDetails = ({
                     <Explanation id="maxPoints">
                       <FormattedMessage
                         id="app.assignment.maxPointsExplanation"
-                        defaultMessage="The amount of points awarded to completely correct solutions submitted before deadline. Solutions with lower correctness are granted relative portion of these points."
+                        defaultMessage="The amount of points awarded to completely correct solutions submitted before the deadline. Solutions with lower correctness are granted a relative portion of these points."
                       />
                     </Explanation>
                   </>
@@ -307,7 +307,7 @@ const AssignmentDetails = ({
                 <Explanation id="solutionFilesLimit">
                   <FormattedMessage
                     id="app.assignment.solutionFilesLimitExplanation"
-                    defaultMessage="The restrictions may limit maximal number of submitted files and their total size."
+                    defaultMessage="The restrictions may limit the maximal number of submitted files and their total size."
                   />
                 </Explanation>
               </th>

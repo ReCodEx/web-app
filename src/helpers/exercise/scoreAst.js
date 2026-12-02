@@ -886,7 +886,7 @@ export class AstNodeNegation extends AstNodeUnary {
   static description = (
     <FormattedMessage
       id="app.scoreConfigExpression.neg.description"
-      defaultMessage="Negates a value of the nested node"
+      defaultMessage="Negates the value of the nested node"
     />
   );
 }
@@ -925,7 +925,7 @@ export class AstNodeTestResult extends AstNode {
   static description = (
     <FormattedMessage
       id="app.scoreConfigExpression.test-result.description"
-      defaultMessage="Input node that takes the result assigned by a judge to a particular test (as value in [0,1] range)"
+      defaultMessage="Input node that takes the result assigned by a judge to a particular test (as a value in the [0,1] range)"
     />
   );
 

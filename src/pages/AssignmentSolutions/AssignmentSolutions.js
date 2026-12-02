@@ -448,7 +448,7 @@ class AssignmentSolutions extends Component {
         resource={assignment}
         icon={<ResultsIcon />}
         title={
-          <FormattedMessage id="app.assignmentSolutions.title" defaultMessage="All Submissions of The Assignment" />
+          <FormattedMessage id="app.assignmentSolutions.title" defaultMessage="All Submissions of the Assignment" />
         }>
         {assignment =>
           hasPermissions(assignment, 'viewAssignmentSolutions') ? (

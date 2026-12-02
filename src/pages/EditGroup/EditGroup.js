@@ -170,7 +170,7 @@ class EditGroup extends Component {
                             <td className="text-body-secondary small p-2">
                               <FormattedMessage
                                 id="app.editGroup.examExplain"
-                                defaultMessage="Exam groups work the same as regular groups internally. The exam flag is mainly an indicator for the users and it may also affect the way how the group is listed or when it is archived. This indicator is completely independent of the Exam terms which can be set on a so named page."
+                                defaultMessage="Exam groups work the same as regular groups internally. The exam flag is mainly an indicator for the users and it may also affect the way the group is listed or when it is archived. This indicator is completely independent of the Exam terms which can be set on the page of the same name."
                               />
                             </td>
                           </tr>
@@ -193,7 +193,7 @@ class EditGroup extends Component {
                       <Col xs={12} sm className="text-body-secondary small">
                         <FormattedMessage
                           id="app.editGroup.archivedExplain"
-                          defaultMessage="Archived groups are containers for students, assignments and results after the course is finished. They are immutable and can be accessed through separate Archive page."
+                          defaultMessage="Archived groups are containers for students, assignments and results after the course is finished. They are immutable and can be accessed through a separate Archive page."
                         />
                       </Col>
                     </Row>

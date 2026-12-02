@@ -32,7 +32,7 @@ const LocalizedExerciseFormField = ({ prefix, data: enabled, previewPreprocessor
           <Explanation id="exercise-description-explanation">
             <FormattedMessage
               id="app.editAssignmentForm.localized.descriptionExplanation"
-              defaultMessage="This descriptions is visible only to supervisors and should briefly summarize the exercise. You can use exercise file link keys in the text (%%link-key%%) which will be replaced with proper URLs for file downloads in after Markdown rendering."
+              defaultMessage="This description is visible only to supervisors and should briefly summarize the exercise. You can use exercise file link keys in the text (%%link-key%%) which will be replaced with proper URLs for file downloads after Markdown rendering."
             />
           </Explanation>
         </>

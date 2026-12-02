@@ -113,7 +113,7 @@ class ChangePassword extends Component {
                 </strong>{' '}
                 <FormattedMessage
                   id="app.changePassword.requestAnotherLink"
-                  defaultMessage="Please request (another) link with an unique token."
+                  defaultMessage="Please request (another) link with a unique token."
                 />
               </Callout>
             )}

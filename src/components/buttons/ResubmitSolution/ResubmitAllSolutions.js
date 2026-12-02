@@ -26,7 +26,7 @@ const ResubmitAllSolutions = ({
   question = (
     <FormattedMessage
       id="app.resubmitSolution.resubmitAllConfirm"
-      defaultMessage="Are you sure you want to resubmit all solutions of all students for this assignment? This can take serious amount of time."
+      defaultMessage="Are you sure you want to resubmit all solutions of all students for this assignment? This can take a serious amount of time."
     />
   ),
 }) => {
@@ -49,7 +49,7 @@ const ResubmitAllSolutions = ({
         ) : (
           <FormattedMessage
             id="app.resubmitSolution.resubmitAll.failedJobTitle"
-            defaultMessage="An attempt for resubmit failed recently"
+            defaultMessage="An attempt to resubmit failed recently"
           />
         )
       }

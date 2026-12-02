@@ -49,7 +49,7 @@ const FilterArchiveGroupsForm = ({
                 <span>
                   <FormattedMessage
                     id="app.filterArchiveGroupsForm.showAll"
-                    defaultMessage="Show also non-archived groups"
+                    defaultMessage="Also show non-archived groups"
                   />
                   :
                 </span>

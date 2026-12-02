@@ -95,7 +95,7 @@ const EditUserUIDataForm = ({
         label={
           <FormattedMessage
             id="app.editUserUIData.dateFormatOverride"
-            defaultMessage="Date format override (if not set, date is formatted according to selected language):"
+            defaultMessage="Date format override (if not set, date is formatted according to the selected language):"
           />
         }
       />
@@ -125,7 +125,7 @@ const EditUserUIDataForm = ({
             <Explanation id="assigned-at" placement="bottom">
               <FormattedMessage
                 id="app.editUserUIData.openOnDoubleClick.explain"
-                defaultMessage="For the listing that show items with buttons or links leading to item details, a double click (anywhere on the listing row) will be used as a shortcut for that button or link."
+                defaultMessage="For listings that show items with buttons or links leading to item details, a double click (anywhere on the listing row) will be used as a shortcut for that button or link."
               />
             </Explanation>
           </>

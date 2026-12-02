@@ -289,7 +289,7 @@ class User extends Component {
                         ) : isStudent ? (
                           <FormattedMessage
                             id="app.user.noGroupsVisibleDetailSelfStudent"
-                            defaultMessage="You are not a member of any groups. You need to join a group first or ask group supervisor to make you a member."
+                            defaultMessage="You are not a member of any groups. You need to join a group first or ask a group supervisor to make you a member."
                           />
                         ) : (
                           <FormattedMessage
@@ -307,7 +307,7 @@ class User extends Component {
                           <UserIcon gapRight={2} className="text-body-secondary" />
                           <FormattedMessage
                             id="app.user.studentOfGroups"
-                            defaultMessage="Groups the user is student of"
+                            defaultMessage="Groups the user is a student of"
                           />
                         </>
                       }
@@ -322,7 +322,7 @@ class User extends Component {
                       title={
                         <>
                           <SuperadminIcon gapRight={2} className="text-body-secondary" />
-                          <FormattedMessage id="app.user.adminOfGroups" defaultMessage="Groups the user administrate" />
+                          <FormattedMessage id="app.user.adminOfGroups" defaultMessage="Groups the user administers" />
                         </>
                       }
                       groups={memberGroups.admin}
@@ -337,7 +337,7 @@ class User extends Component {
                           <SupervisorIcon gapRight={2} className="text-body-secondary" />
                           <FormattedMessage
                             id="app.user.supervisorOfGroups"
-                            defaultMessage="Groups the user supervise"
+                            defaultMessage="Groups the user supervises"
                           />
                         </>
                       }
@@ -351,7 +351,7 @@ class User extends Component {
                       title={
                         <>
                           <ObserverIcon gapRight={2} className="text-body-secondary" />
-                          <FormattedMessage id="app.user.observerOfGroups" defaultMessage="Groups the user observe" />
+                          <FormattedMessage id="app.user.observerOfGroups" defaultMessage="Groups the user observes" />
                         </>
                       }
                       groups={memberGroups.observer}

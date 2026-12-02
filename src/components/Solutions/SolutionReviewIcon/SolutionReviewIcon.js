@@ -38,7 +38,7 @@ const SolutionReviewIcon = ({ id, review, isReviewer = false, placement = 'botto
             {review.issues > 0 ? (
               <FormattedMessage
                 id="app.solutionReviewIcon.tooltip.issues"
-                defaultMessage="The reviewer created {issues} {issues, plural, one {issue} other {issues}}, please, fix {issues, plural, one {it} other {them}} in the next solution."
+                defaultMessage="The reviewer created {issues} {issues, plural, one {issue} other {issues}}, please fix {issues, plural, one {it} other {them}} in the next solution."
                 values={{ issues: review.issues }}
               />
             ) : (

@@ -14,7 +14,7 @@ const NotFound = () => (
       <p>
         <FormattedMessage
           id="app.notFound.text"
-          defaultMessage="Either you got a wrong (possibly old) URL in your address bar, or we have a bug in links generator."
+          defaultMessage="Either you got a wrong (possibly old) URL in your address bar, or we have a bug in the link generator."
         />
       </p>
     </div>

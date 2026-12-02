@@ -145,7 +145,7 @@ const AsyncJobsList = ({ asyncJobs, abort = null, links: { ASSIGNMENT_DETAIL_URI
                       question={
                         <FormattedMessage
                           id="app.asyncJobs.list.abortConfirm"
-                          defaultMessage="Do you really wish to abort selected background job?"
+                          defaultMessage="Do you really wish to abort the selected background job?"
                         />
                       }>
                       <AbortIcon className="text-danger" gapRight={2} />

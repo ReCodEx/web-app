@@ -21,7 +21,7 @@ export const LOCK_EXPLANATION = {
   restricted: (
     <FormattedMessage
       id="app.groupExams.lockExplanation.restricted"
-      defaultMessage="Users taking the exam will not be allowed to access any other group, not even for reading (so that are cut of source codes they submitted before the exam)."
+      defaultMessage="Users taking the exam will not be allowed to access any other group, not even for reading (so that they are cut off from source codes they submitted before the exam)."
     />
   ),
   accepted: (

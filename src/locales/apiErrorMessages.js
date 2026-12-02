@@ -18,7 +18,7 @@ const apiErrorCodes = defineMessages({
   '400-010': {
     id: 'app.apiErrorCodes.400-010',
     defaultMessage:
-      'The data were modified by someone else while you were editing them (a newer version exist). The update was aborted to prevent accidental overwrite of recent modifications.',
+      'The data were modified by someone else while you were editing them (a newer version exists). The update was aborted to prevent accidental overwrite of recent modifications.',
   },
   '400-101': { id: 'app.apiErrorCodes.400-101', defaultMessage: 'The credentials are not valid.' },
   '400-104': {
@@ -28,7 +28,7 @@ const apiErrorCodes = defineMessages({
   '400-105': {
     id: 'app.apiErrorCodes.400-105',
     defaultMessage:
-      'Attempt to register a new user failed since external authenticator did not provide a role. The external user identity may not have required attributes.',
+      'Attempt to register a new user failed since the external authenticator did not provide a role. The external user identity may not have the required attributes.',
   },
   '400-110': {
     id: 'app.apiErrorCodes.400-110',
