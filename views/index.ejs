@@ -94,7 +94,7 @@ function recodexIsXmas() {
       window.__RECODEX_CONFIG__ = <%- config %>;
       <%= (recodexIsXmas()) ? 'window.recodexmas = true;' : '' %>
     </script>
-    <script src="<%= bundle %>"></script>
+    <script src="<%= bundle %>" crossorigin="anonymous"></script>
     <script>
       document.getElementById('loading-screen').remove();
       document.body.classList.remove('loading');

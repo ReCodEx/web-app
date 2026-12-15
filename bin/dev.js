@@ -46,6 +46,9 @@ const server = new WebpackDevServer(
       directory: path.join(__dirname, '..', 'public'),
     },
     hot: true,
+    // the bundle is loaded cross-origin (with crossorigin attribute), so the browser does not mute its errors
+    // (otherwise window 'error' events carry no details and 'unhandledrejection' events are not fired at all)
+    headers: { 'Access-Control-Allow-Origin': '*' },
     host: 'localhost',
     allowedHosts: 'all',
     port: WEBPACK_DEV_SERVER_PORT,
@@ -66,15 +69,7 @@ const server = new WebpackDevServer(
     )}`
   );
 })();
-/*
-server.listen(WEBPACK_DEV_SERVER_PORT, 'localhost', () => {
-  console.log(
-    `${colors.yellow('WebpackDevServer')} is running on ${colors.underline(
-      `http://localhost:${WEBPACK_DEV_SERVER_PORT}`
-    )}`
-  );
-});
-*/
+
 app.listen(PORT, () => {
   /* eslint-disable-next-line no-console */
   console.log(`${colors.green('WebApp')} is running on ${colors.underline(`http://localhost:${PORT}`)}`);
