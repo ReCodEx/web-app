@@ -1,5 +1,6 @@
 import saveAs from 'file-saver';
 import { createApiAction } from '../../middleware/apiMiddleware.js';
+import { isAbortError } from './tools.js';
 import { addNotification } from '../../modules/notifications.js';
 
 const trivialFileNameSelector = (id, _) => id;
@@ -46,7 +47,8 @@ export const downloadHelper =
         saveAs(typedBlob, fileName, { autoBom: false });
         return Promise.resolve();
       })
-      .catch(e => dispatch(addNotification(e.message, false)));
+      // no notification if the download was aborted (the user navigated away)
+      .catch(e => !isAbortError(e) && dispatch(addNotification(e.message, false)));
   };
 
 export const downloadString = (fileName, data, contentType, addBOM = false) => {

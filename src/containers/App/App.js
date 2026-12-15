@@ -9,6 +9,7 @@ import { fab as brandIcons } from '@fortawesome/free-brands-svg-icons';
 
 import LoginExternFinalization from '../../pages/LoginExternFinalization';
 import LayoutContainer from '../LayoutContainer';
+import ErrorPage from '../../pages/ErrorPage';
 import { loggedInUserIdSelector, selectedInstanceId, accessTokenSelector } from '../../redux/selectors/auth.js';
 import { fetchUserIfNeeded } from '../../redux/modules/users.js';
 import { getUser, fetchUserStatus } from '../../redux/selectors/users.js';
@@ -28,6 +29,7 @@ import { pathHasCustomLoadGroups, suspendAbortPendingRequestsOptimization } from
 import { LoadingIcon } from '../../components/icons';
 import { SESSION_EXPIRED_MESSAGE } from '../../redux/helpers/api/tools.js';
 import withRouter, { withRouterProps } from '../../helpers/withRouter.js';
+import { reportError } from '../../helpers/errorReporting.js';
 
 import './recodex.css';
 
@@ -66,6 +68,23 @@ class App extends Component {
     super();
     this.isRefreshingToken = false;
     this.reloadsCount = 0;
+    this.state = { crashed: false };
+  }
+
+  /**
+   * Makes this component an error boundary -- an exception thrown while rendering any descendant
+   * replaces the whole layout with the error page (no reset, the user is expected to reload the page).
+   */
+  static getDerivedStateFromError() {
+    return { crashed: true };
+  }
+
+  componentDidCatch(error, info) {
+    reportError(error, {
+      userId: this.props.userId || null,
+      componentStack: info?.componentStack || null,
+      source: 'App.componentDidCatch',
+    });
   }
 
   componentDidMount() {
@@ -153,6 +172,10 @@ class App extends Component {
 
   render() {
     const { userId, instanceId } = this.props;
+
+    if (this.state.crashed) {
+      return <ErrorPage />;
+    }
 
     return userId && !instanceId ? (
       <div

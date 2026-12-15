@@ -8,6 +8,7 @@ import authMiddleware from './middleware/authMiddleware.js';
 import apiMiddleware from './middleware/apiMiddleware.js';
 import loggerMiddleware from './middleware/loggerMiddleware.js';
 import langMiddleware from './middleware/langMiddleware.js';
+import errorReportingMiddleware from './middleware/errorReportingMiddleware.js';
 import createReducer from './reducer.js';
 import { actionTypes as authActionTypes } from './modules/authTypes.js';
 import { actionTypes as switchingActionTypes } from './modules/userSwitching.js';
@@ -29,6 +30,9 @@ export const configureOurStore = (preloadedState, token, instanceId, lang) => {
     middleware: getDefaultMiddleware => {
       const defaultMiddleware = getDefaultMiddleware({ serializableCheck: false, immutableCheck: false });
       const middleware = [
+        // must be first to wrap the whole chain; browser only (the buffer of recent actions is global,
+        // on the server it would be shared among requests of different users)
+        ...(canUseDOM ? [errorReportingMiddleware] : []),
         langMiddleware,
         authMiddleware,
         apiMiddleware,
