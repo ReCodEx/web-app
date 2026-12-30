@@ -1,7 +1,7 @@
 %define name recodex-web
 %define short_name web-app
-%define version 2.24.0
-%define unmangled_version f49d75d176639a5aa6e2b9cb8a50786793c004f7
+%define version 2.25.0
+%define unmangled_version 3f66ee10d750095847a483763522270088379dd1
 %define release 1
 
 Summary: ReCodEx web-app component
